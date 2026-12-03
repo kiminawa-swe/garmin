@@ -1,13 +1,11 @@
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
-import Toybox.Graphics;
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
-import Toybox.Lang;
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
-import Toybox.System;
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
-import Toybox.WatchUi;
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; @symbol_classdef = [garminView,6,6,16]; @symbol_extends<0> = [WatchUi,6,25,32]; @symbol_extends<1> = [WatchFace,6,33,42]; ]
-class garminView extends WatchUi.WatchFace {
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [System,2,13,19]; ]
+using Toybox.System;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Graphics,3,13,21]; ]
+using Toybox.Graphics;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; @symbol_classdef = [ShuttleGlanceView,6,6,23]; @symbol_extends<0> = [WatchUi,6,32,39]; @symbol_extends<1> = [GlanceView,6,40,50]; ]
+class ShuttleGlanceView extends WatchUi.GlanceView {
     [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; ]
     <init> {
     }
@@ -15,123 +13,640 @@ class garminView extends WatchUi.WatchFace {
     static
     <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; ]
     function initialize() as Void {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_8_26_10_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 9 8 ]
-        symbol [ WatchFace %tmp.2 9 8 17 ];
-        %tmp.2 = getv ? :WatchFace;
-        symbol [ initialize %tmp.3 9 18 28 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_7_26_9_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 8 8 ]
+        symbol [ GlanceView %tmp.2 8 8 18 ];
+        %tmp.2 = getv ? :GlanceView;
+        symbol [ initialize %tmp.3 8 19 29 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_8_26_10_4_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_7_26_9_4_stop:
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 13; @symbol_functiondef = [onLayout,13,13,21]; @symbol_param<0> = [dc,13,22,24]; @symbol_param<0>_type<0> = [Dc,13,28,30]; ]
-    function onLayout(dc as Dc) as Void {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_13_40_15_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 14 8 ]
-        %tmp.1 = self;
-        symbol [ setLayout %tmp.2 14 8 17 ];
-        %tmp.2 = getv function %tmp.1 :setLayout;
-        symbol [ Rez %tmp.4 14 18 21 ];
-        %tmp.4 = getv ? :Rez;
-        symbol [ Layouts %tmp.5 14 22 29 ];
-        %tmp.5 = getv %tmp.4 :Layouts;
-        symbol [ WatchFace %tmp.6 14 30 39 ];
-        %tmp.6 = getv function %tmp.5 :WatchFace;
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 11; @symbol_functiondef = [onUpdate,11,13,21]; @symbol_param<0> = [dc,11,22,24]; ]
+    function onUpdate(dc) {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 12 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 12 8 10 ];
+        symbol [ setColor %tmp.2 12 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 12 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 12 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 12 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.6 12 51 68 ];
+        %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 13 8 ]
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 14 40 42 ];
-        %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
-        invoke %tmp.1 %tmp.2(%tmp.8);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_13_40_15_4_stop:
+        symbol [ dc %tmp.7 13 8 10 ];
+        symbol [ drawText %tmp.8 13 11 19 ];
+        %tmp.8 = getv function %tmp.7 :drawText;
+        %tmp.9 = 0;
+        %tmp.10 = 2;
+        symbol [ Graphics %tmp.11 13 26 34 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.12 13 35 45 ];
+        %tmp.12 = getv %tmp.11 :FONT_XTINY;
+        %tmp.13 = "UTM Shuttle (E1)";
+        symbol [ Graphics %tmp.14 13 67 75 ];
+        %tmp.14 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.15 13 76 93 ];
+        %tmp.15 = getv %tmp.14 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.12, %tmp.13, %tmp.15);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 15 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_stop" ]
+        %nextBus.1 = local;
+        symbol [ nextBus %nextBus.1 15 12 19 ];
+        %tmp.16 = self;
+        symbol [ getNextBusInfo %tmp.17 15 22 36 ];
+        %tmp.17 = getv function %tmp.16 :getNextBusInfo;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        lputv %nextBus.1 %tmp.18;
+        symbol [ nextBus %nextBus.1 15 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 16 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_stmt:
+        %tmp.19 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.19 16 12 19 ];
+        %tmp.20 = null;
+        %tmp.21 = ne %tmp.19 %tmp.20;
+        bf %tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_29_18_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 17 12 ]
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 17 12 14 ];
+        symbol [ drawText %tmp.23 17 15 23 ];
+        %tmp.23 = getv function %tmp.22 :drawText;
+        %tmp.24 = 0;
+        %tmp.25 = 20;
+        symbol [ Graphics %tmp.26 17 31 39 ];
+        %tmp.26 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.27 17 40 51 ];
+        %tmp.27 = getv %tmp.26 :FONT_MEDIUM;
+        %tmp.28 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.28 17 53 60 ];
+        %tmp.29 = as %tmp.28 { (!Null) };
+        %tmp.31 = const :timeStr;
+        symbol [ timeStr %tmp.31 17 62 69 const ];
+        %tmp.32 = agetv %tmp.29 %tmp.31;
+        %tmp.33 = " (";
+        %tmp.34 = add %tmp.32 %tmp.33;
+        %tmp.35 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.35 17 80 87 ];
+        %tmp.36 = as %tmp.35 { (!Null) };
+        %tmp.38 = const :countdown;
+        symbol [ countdown %tmp.38 17 89 98 const ];
+        %tmp.39 = agetv %tmp.36 %tmp.38;
+        %tmp.40 = add %tmp.34 %tmp.39;
+        %tmp.41 = "m)";
+        %tmp.42 = add %tmp.40 %tmp.41;
+        symbol [ Graphics %tmp.43 17 108 116 ];
+        %tmp.43 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.44 17 117 134 ];
+        %tmp.44 = getv %tmp.43 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25, %tmp.27, %tmp.42, %tmp.44);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_29_18_8_stop:
+        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_else_false:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_18_15_20_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 19 12 ]
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 19 12 14 ];
+        symbol [ drawText %tmp.46 19 15 23 ];
+        %tmp.46 = getv function %tmp.45 :drawText;
+        %tmp.47 = 0;
+        %tmp.48 = 20;
+        symbol [ Graphics %tmp.49 19 31 39 ];
+        %tmp.49 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.50 19 40 51 ];
+        %tmp.50 = getv %tmp.49 :FONT_MEDIUM;
+        %tmp.51 = "No more buses today";
+        symbol [ Graphics %tmp.52 19 76 84 ];
+        %tmp.52 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.53 19 85 102 ];
+        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.45 %tmp.46(%tmp.47, %tmp.48, %tmp.50, %tmp.51, %tmp.53);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_18_15_20_8_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_end:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_stop:
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 20; @symbol_functiondef = [onShow,20,13,19]; ]
-    function onShow() as Void {
+}
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; @symbol_classdef = [garminView,25,6,16]; @symbol_extends<0> = [WatchUi,25,25,32]; @symbol_extends<1> = [View,25,33,37]; ]
+class garminView extends WatchUi.View {
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; ]
+    <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 24; @symbol_functiondef = [onUpdate,24,13,21]; @symbol_param<0> = [dc,24,22,24]; @symbol_param<0>_type<0> = [Dc,24,28,30]; ]
-    function onUpdate(dc as Dc) as Void {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 26 8 ]
-        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_stop" ]
-        %clockTime.1 = local;
-        symbol [ clockTime %clockTime.1 26 12 21 ];
-        symbol [ System %tmp.1 26 24 30 ];
-        %tmp.1 = getm $.Toybox.System;
-        symbol [ getClockTime %tmp.2 26 31 43 ];
-        %tmp.2 = getv function %tmp.1 :getClockTime;
-        %tmp.3 = invoke %tmp.1 %tmp.2();
-        lputv %clockTime.1 %tmp.3;
-        symbol [ clockTime %clockTime.1 26 12 21 ];
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 26; @symbol_functiondef = [initialize,26,13,23]; ]
+    function initialize() as Void {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_26_26_28_4_start:
 [ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 27 8 ]
-        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_stop" ]
-        %timeString.2 = local;
-        symbol [ timeString %timeString.2 27 12 22 ];
-        symbol [ Lang %tmp.4 27 25 29 ];
-        %tmp.4 = getm $.Toybox.Lang;
-        symbol [ format %tmp.5 27 30 36 ];
-        %tmp.5 = getv function %tmp.4 :format;
-        %tmp.6 = "$1$:$2$";
-        %tmp.7 = newa 2;
-        %tmp.8 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.8 27 49 58 ];
-        symbol [ hour %tmp.9 27 59 63 ];
-        %tmp.9 = getv %tmp.8 :hour;
-        %tmp.10 = dup %tmp.7;
-        %tmp.11 = aputv %tmp.10 0 %tmp.9;
-        %tmp.12 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.12 27 65 74 ];
-        symbol [ min %tmp.13 27 75 78 ];
-        %tmp.13 = getv %tmp.12 :min;
-        symbol [ format %tmp.14 27 79 85 ];
-        %tmp.14 = getv function %tmp.13 :format;
-        %tmp.15 = "%02d";
-        %tmp.16 = invoke %tmp.13 %tmp.14(%tmp.15);
-        %tmp.17 = dup %tmp.11;
-        %tmp.18 = aputv %tmp.17 1 %tmp.16;
-        %tmp.19 = invoke %tmp.4 %tmp.5(%tmp.6, %tmp.18);
-        lputv %timeString.2 %tmp.19;
-        symbol [ timeString %timeString.2 27 12 22 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 28 8 ]
-        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_stop" ]
-        %view.3 = local;
-        symbol [ view %view.3 28 12 16 ];
-        symbol [ View %tmp.21 28 19 23 ];
-        %tmp.21 = getv ? :View;
-        symbol [ findDrawableById %tmp.22 28 24 40 ];
-        %tmp.22 = getv function %tmp.21 :findDrawableById;
-        %tmp.23 = "TimeLabel";
-        %tmp.24 = invoke %tmp.21 %tmp.22(%tmp.23);
-        %tmp.25 = as %tmp.24 Text;
-        symbol [ Text %tmp.25 28 57 61 ];
-        lputv %view.3 %tmp.25;
-        symbol [ view %view.3 28 12 16 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 29 8 ]
-        %tmp.26 = lgetv %view.3;
-        symbol [ view %tmp.26 29 8 12 ];
-        symbol [ setText %tmp.27 29 13 20 ];
-        %tmp.27 = getv function %tmp.26 :setText;
-        %tmp.28 = lgetv %timeString.2;
-        symbol [ timeString %tmp.28 29 21 31 ];
-        invoke %tmp.26 %tmp.27(%tmp.28);
+        symbol [ View %tmp.2 27 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 27 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_26_26_28_4_stop:
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 30; @symbol_functiondef = [onUpdate,30,13,21]; @symbol_param<0> = [dc,30,22,24]; ]
+    function onUpdate(dc) {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 31 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 31 8 10 ];
+        symbol [ setColor %tmp.2 31 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 31 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.4 31 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_BLACK;
+        symbol [ Graphics %tmp.5 31 42 50 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 31 51 62 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
 [ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 32 8 ]
-        symbol [ View %tmp.30 32 8 12 ];
-        %tmp.30 = getv ? :View;
-        symbol [ onUpdate %tmp.31 32 13 21 ];
-        %tmp.31 = getv function %tmp.30 :onUpdate;
-        %tmp.32 = lgetv %dc;
-        symbol [ dc %tmp.32 32 22 24 ];
-        invoke %tmp.30 %tmp.31(%tmp.32);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_40_33_4_stop:
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 32 8 10 ];
+        symbol [ clear %tmp.8 32 11 16 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 34 8 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 34 8 10 ];
+        symbol [ setColor %tmp.10 34 11 19 ];
+        %tmp.10 = getv function %tmp.9 :setColor;
+        symbol [ Graphics %tmp.11 34 20 28 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.12 34 29 40 ];
+        %tmp.12 = getv %tmp.11 :COLOR_WHITE;
+        symbol [ Graphics %tmp.13 34 42 50 ];
+        %tmp.13 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.14 34 51 68 ];
+        %tmp.14 = getv %tmp.13 :COLOR_TRANSPARENT;
+        invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 35 8 ]
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 35 8 10 ];
+        symbol [ drawText %tmp.16 35 11 19 ];
+        %tmp.16 = getv function %tmp.15 :drawText;
+        %tmp.17 = lgetv %dc;
+        symbol [ dc %tmp.17 35 20 22 ];
+        symbol [ getWidth %tmp.18 35 23 31 ];
+        %tmp.18 = getv function %tmp.17 :getWidth;
+        %tmp.19 = invoke %tmp.17 %tmp.18();
+        %tmp.20 = 2;
+        %tmp.21 = div %tmp.19 %tmp.20;
+        %tmp.22 = 15;
+        symbol [ Graphics %tmp.23 35 43 51 ];
+        %tmp.23 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.24 35 52 63 ];
+        %tmp.24 = getv %tmp.23 :FONT_MEDIUM;
+        %tmp.25 = "KDOJ -> Cluster";
+        symbol [ Graphics %tmp.26 35 84 92 ];
+        %tmp.26 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.27 35 93 112 ];
+        %tmp.27 = getv %tmp.26 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.15 %tmp.16(%tmp.21, %tmp.22, %tmp.24, %tmp.25, %tmp.27);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 37 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_stop" ]
+        %nextBus.1 = local;
+        symbol [ nextBus %nextBus.1 37 12 19 ];
+        %tmp.28 = self;
+        symbol [ getNextBusInfo %tmp.29 37 22 36 ];
+        %tmp.29 = getv function %tmp.28 :getNextBusInfo;
+        %tmp.30 = invoke %tmp.28 %tmp.29();
+        lputv %nextBus.1 %tmp.30;
+        symbol [ nextBus %nextBus.1 37 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 38 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_stmt:
+        %tmp.31 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.31 38 12 19 ];
+        %tmp.32 = null;
+        %tmp.33 = ne %tmp.31 %tmp.32;
+        bf %tmp.33 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_29_41_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 39 12 ]
+        %tmp.34 = lgetv %dc;
+        symbol [ dc %tmp.34 39 12 14 ];
+        symbol [ drawText %tmp.35 39 15 23 ];
+        %tmp.35 = getv function %tmp.34 :drawText;
+        %tmp.36 = lgetv %dc;
+        symbol [ dc %tmp.36 39 24 26 ];
+        symbol [ getWidth %tmp.37 39 27 35 ];
+        %tmp.37 = getv function %tmp.36 :getWidth;
+        %tmp.38 = invoke %tmp.36 %tmp.37();
+        %tmp.39 = 2;
+        %tmp.40 = div %tmp.38 %tmp.39;
+        %tmp.41 = 60;
+        symbol [ Graphics %tmp.42 39 47 55 ];
+        %tmp.42 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.43 39 56 66 ];
+        %tmp.43 = getv %tmp.42 :FONT_LARGE;
+        %tmp.44 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.44 39 68 75 ];
+        %tmp.45 = as %tmp.44 { (!Null) };
+        %tmp.47 = const :timeStr;
+        symbol [ timeStr %tmp.47 39 77 84 const ];
+        %tmp.48 = agetv %tmp.45 %tmp.47;
+        symbol [ Graphics %tmp.49 39 87 95 ];
+        %tmp.49 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.50 39 96 115 ];
+        %tmp.50 = getv %tmp.49 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.34 %tmp.35(%tmp.40, %tmp.41, %tmp.43, %tmp.48, %tmp.50);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 40 12 ]
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 40 12 14 ];
+        symbol [ drawText %tmp.52 40 15 23 ];
+        %tmp.52 = getv function %tmp.51 :drawText;
+        %tmp.53 = lgetv %dc;
+        symbol [ dc %tmp.53 40 24 26 ];
+        symbol [ getWidth %tmp.54 40 27 35 ];
+        %tmp.54 = getv function %tmp.53 :getWidth;
+        %tmp.55 = invoke %tmp.53 %tmp.54();
+        %tmp.56 = 2;
+        %tmp.57 = div %tmp.55 %tmp.56;
+        %tmp.58 = 110;
+        symbol [ Graphics %tmp.59 40 48 56 ];
+        %tmp.59 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.60 40 57 67 ];
+        %tmp.60 = getv %tmp.59 :FONT_SMALL;
+        %tmp.61 = "In ";
+        %tmp.62 = lgetv %nextBus.1;
+        symbol [ nextBus %tmp.62 40 77 84 ];
+        %tmp.63 = as %tmp.62 { (!Null) };
+        %tmp.65 = const :countdown;
+        symbol [ countdown %tmp.65 40 86 95 const ];
+        %tmp.66 = agetv %tmp.63 %tmp.65;
+        %tmp.67 = add %tmp.61 %tmp.66;
+        %tmp.68 = " minutes";
+        %tmp.69 = add %tmp.67 %tmp.68;
+        symbol [ Graphics %tmp.70 40 111 119 ];
+        %tmp.70 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.71 40 120 139 ];
+        %tmp.71 = getv %tmp.70 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.51 %tmp.52(%tmp.57, %tmp.58, %tmp.60, %tmp.69, %tmp.71);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_29_41_8_stop:
+        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_else_false:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_41_15_43_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 42 12 ]
+        %tmp.72 = lgetv %dc;
+        symbol [ dc %tmp.72 42 12 14 ];
+        symbol [ drawText %tmp.73 42 15 23 ];
+        %tmp.73 = getv function %tmp.72 :drawText;
+        %tmp.74 = lgetv %dc;
+        symbol [ dc %tmp.74 42 24 26 ];
+        symbol [ getWidth %tmp.75 42 27 35 ];
+        %tmp.75 = getv function %tmp.74 :getWidth;
+        %tmp.76 = invoke %tmp.74 %tmp.75();
+        %tmp.77 = 2;
+        %tmp.78 = div %tmp.76 %tmp.77;
+        %tmp.79 = 70;
+        symbol [ Graphics %tmp.80 42 47 55 ];
+        %tmp.80 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.81 42 56 66 ];
+        %tmp.81 = getv %tmp.80 :FONT_SMALL;
+        %tmp.82 = "Service Ended";
+        symbol [ Graphics %tmp.83 42 85 93 ];
+        %tmp.83 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.84 42 94 113 ];
+        %tmp.84 = getv %tmp.83 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.72 %tmp.73(%tmp.78, %tmp.79, %tmp.81, %tmp.82, %tmp.84);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_41_15_43_8_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 45 8 ]
+        %tmp.85 = lgetv %dc;
+        symbol [ dc %tmp.85 45 8 10 ];
+        symbol [ drawText %tmp.86 45 11 19 ];
+        %tmp.86 = getv function %tmp.85 :drawText;
+        %tmp.87 = lgetv %dc;
+        symbol [ dc %tmp.87 45 20 22 ];
+        symbol [ getWidth %tmp.88 45 23 31 ];
+        %tmp.88 = getv function %tmp.87 :getWidth;
+        %tmp.89 = invoke %tmp.87 %tmp.88();
+        %tmp.90 = 2;
+        %tmp.91 = div %tmp.89 %tmp.90;
+        %tmp.92 = 170;
+        symbol [ Graphics %tmp.93 45 44 52 ];
+        %tmp.93 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.94 45 53 63 ];
+        %tmp.94 = getv %tmp.93 :FONT_XTINY;
+        %tmp.95 = "Press Back to Exit";
+        symbol [ Graphics %tmp.96 45 87 95 ];
+        %tmp.96 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.97 45 96 115 ];
+        %tmp.97 = getv %tmp.96 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.85 %tmp.86(%tmp.91, %tmp.92, %tmp.94, %tmp.95, %tmp.97);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_stop:
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 38; @symbol_functiondef = [onHide,38,13,19]; ]
-    function onHide() as Void {
-    }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 42; @symbol_functiondef = [onExitSleep,42,13,24]; ]
-    function onExitSleep() as Void {
-    }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 46; @symbol_functiondef = [onEnterSleep,46,13,25]; ]
-    function onEnterSleep() as Void {
-    }
+}
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 50; @symbol_functiondef = [getNextBusInfo,50,9,23]; ]
+function getNextBusInfo() {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 52 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
+    %schedule.1 = local;
+    symbol [ schedule %schedule.1 52 8 16 ];
+    %tmp.1 = newa 20;
+    %tmp.2 = 420;
+    %tmp.3 = dup %tmp.1;
+    %tmp.4 = aputv %tmp.3 0 %tmp.2;
+    %tmp.5 = 450;
+    %tmp.6 = dup %tmp.4;
+    %tmp.7 = aputv %tmp.6 1 %tmp.5;
+    %tmp.8 = 480;
+    %tmp.9 = dup %tmp.7;
+    %tmp.10 = aputv %tmp.9 2 %tmp.8;
+    %tmp.11 = 510;
+    %tmp.12 = dup %tmp.10;
+    %tmp.13 = aputv %tmp.12 3 %tmp.11;
+    %tmp.14 = 540;
+    %tmp.15 = dup %tmp.13;
+    %tmp.16 = aputv %tmp.15 4 %tmp.14;
+    %tmp.17 = 570;
+    %tmp.18 = dup %tmp.16;
+    %tmp.19 = aputv %tmp.18 5 %tmp.17;
+    %tmp.20 = 660;
+    %tmp.21 = dup %tmp.19;
+    %tmp.22 = aputv %tmp.21 6 %tmp.20;
+    %tmp.23 = 690;
+    %tmp.24 = dup %tmp.22;
+    %tmp.25 = aputv %tmp.24 7 %tmp.23;
+    %tmp.26 = 720;
+    %tmp.27 = dup %tmp.25;
+    %tmp.28 = aputv %tmp.27 8 %tmp.26;
+    %tmp.29 = 750;
+    %tmp.30 = dup %tmp.28;
+    %tmp.31 = aputv %tmp.30 9 %tmp.29;
+    %tmp.32 = 780;
+    %tmp.33 = dup %tmp.31;
+    %tmp.34 = aputv %tmp.33 10 %tmp.32;
+    %tmp.35 = 810;
+    %tmp.36 = dup %tmp.34;
+    %tmp.37 = aputv %tmp.36 11 %tmp.35;
+    %tmp.38 = 840;
+    %tmp.39 = dup %tmp.37;
+    %tmp.40 = aputv %tmp.39 12 %tmp.38;
+    %tmp.41 = 870;
+    %tmp.42 = dup %tmp.40;
+    %tmp.43 = aputv %tmp.42 13 %tmp.41;
+    %tmp.44 = 900;
+    %tmp.45 = dup %tmp.43;
+    %tmp.46 = aputv %tmp.45 14 %tmp.44;
+    %tmp.47 = 960;
+    %tmp.48 = dup %tmp.46;
+    %tmp.49 = aputv %tmp.48 15 %tmp.47;
+    %tmp.50 = 990;
+    %tmp.51 = dup %tmp.49;
+    %tmp.52 = aputv %tmp.51 16 %tmp.50;
+    %tmp.53 = 1020;
+    %tmp.54 = dup %tmp.52;
+    %tmp.55 = aputv %tmp.54 17 %tmp.53;
+    %tmp.56 = 1050;
+    %tmp.57 = dup %tmp.55;
+    %tmp.58 = aputv %tmp.57 18 %tmp.56;
+    %tmp.59 = 1080;
+    %tmp.60 = dup %tmp.58;
+    %tmp.61 = aputv %tmp.60 19 %tmp.59;
+    lputv %schedule.1 %tmp.61;
+    symbol [ schedule %schedule.1 52 8 16 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 54 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
+    %clock.2 = local;
+    symbol [ clock %clock.2 54 8 13 ];
+    symbol [ System %tmp.62 54 16 22 ];
+    %tmp.62 = getm $.Toybox.System;
+    symbol [ getClockTime %tmp.63 54 23 35 ];
+    %tmp.63 = getv function %tmp.62 :getClockTime;
+    %tmp.64 = invoke %tmp.62 %tmp.63();
+    lputv %clock.2 %tmp.64;
+    symbol [ clock %clock.2 54 8 13 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 55 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
+    %currentMins.3 = local;
+    symbol [ currentMins %currentMins.3 55 8 19 ];
+    %tmp.65 = lgetv %clock.2;
+    symbol [ clock %tmp.65 55 23 28 ];
+    symbol [ hour %tmp.66 55 29 33 ];
+    %tmp.66 = getv %tmp.65 :hour;
+    %tmp.67 = 60;
+    %tmp.68 = mul %tmp.66 %tmp.67;
+    %tmp.69 = lgetv %clock.2;
+    symbol [ clock %tmp.69 55 42 47 ];
+    symbol [ min %tmp.70 55 48 51 ];
+    %tmp.70 = getv %tmp.69 :min;
+    %tmp.71 = add %tmp.68 %tmp.70;
+    lputv %currentMins.3 %tmp.71;
+    symbol [ currentMins %currentMins.3 55 8 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 57 4 ]
+    for @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_incr @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_init:
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_begin" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end" ]
+    %i.4 = local;
+    symbol [ i %i.4 57 13 14 ];
+    %tmp.72 = 0;
+    lputv %i.4 %tmp.72;
+    symbol [ i %i.4 57 13 14 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test:
+    %tmp.73 = lgetv %i.4;
+    symbol [ i %tmp.73 57 20 21 ];
+    %tmp.74 = lgetv %schedule.1;
+    symbol [ schedule %tmp.74 57 24 32 ];
+    symbol [ size %tmp.75 57 33 37 ];
+    %tmp.75 = getv function %tmp.74 :size;
+    %tmp.76 = invoke %tmp.74 %tmp.75();
+    %tmp.77 = lt %tmp.73 %tmp.76;
+    bf %tmp.77 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_begin:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 58 8 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_stop" ]
+    %busMins.5 = local;
+    symbol [ busMins %busMins.5 58 12 19 ];
+    %tmp.78 = lgetv %schedule.1;
+    symbol [ schedule %tmp.78 58 22 30 ];
+    %tmp.79 = lgetv %i.4;
+    symbol [ i %tmp.79 58 31 32 ];
+    %tmp.80 = agetv %tmp.78 %tmp.79;
+    lputv %busMins.5 %tmp.80;
+    symbol [ busMins %busMins.5 58 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 59 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_stmt:
+    %tmp.81 = lgetv %busMins.5;
+    symbol [ busMins %tmp.81 59 12 19 ];
+    %tmp.82 = lgetv %currentMins.3;
+    symbol [ currentMins %tmp.82 59 23 34 ];
+    %tmp.83 = gte %tmp.81 %tmp.82;
+    bf %tmp.83 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 60 12 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_stop" ]
+    %diff.6 = local;
+    symbol [ diff %diff.6 60 16 20 ];
+    %tmp.84 = lgetv %busMins.5;
+    symbol [ busMins %tmp.84 60 23 30 ];
+    %tmp.85 = lgetv %currentMins.3;
+    symbol [ currentMins %tmp.85 60 33 44 ];
+    %tmp.86 = sub %tmp.84 %tmp.85;
+    lputv %diff.6 %tmp.86;
+    symbol [ diff %diff.6 60 16 20 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 61 12 ]
+    %tmp.87 = newd 2;
+    %tmp.89 = const :timeStr;
+    symbol [ timeStr %tmp.89 62 17 24 const ];
+    %tmp.90 = self;
+    symbol [ formatMinutes %tmp.91 62 28 41 ];
+    %tmp.91 = getv function %tmp.90 :formatMinutes;
+    %tmp.92 = lgetv %busMins.5;
+    symbol [ busMins %tmp.92 62 42 49 ];
+    %tmp.93 = invoke %tmp.90 %tmp.91(%tmp.92);
+    %tmp.94 = dup %tmp.87;
+    %tmp.95 = aputv %tmp.94 %tmp.89 %tmp.93;
+    %tmp.97 = const :countdown;
+    symbol [ countdown %tmp.97 63 17 26 const ];
+    %tmp.98 = lgetv %diff.6;
+    symbol [ diff %tmp.98 63 30 34 ];
+    %tmp.99 = dup %tmp.95;
+    %tmp.100 = aputv %tmp.99 %tmp.97 %tmp.98;
+    ret %tmp.100;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_stop:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_incr:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 57 ]
+    %tmp.103 = lgetv %i.4;
+    symbol [ i %tmp.103 57 41 42 ];
+    %tmp.104 = add %tmp.103 1;
+    lputv %i.4 %tmp.104;
+    symbol [ i %i.4 57 41 42 ];
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 67 4 ]
+    %tmp.105 = null;
+    ret %tmp.105;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop:
+}
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 70; @symbol_functiondef = [formatMinutes,70,9,22]; @symbol_param<0> = [totalMins,70,23,32]; ]
+function formatMinutes(totalMins) {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 71 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    %h.1 = local;
+    symbol [ h %h.1 71 8 9 ];
+    %tmp.1 = lgetv %totalMins;
+    symbol [ totalMins %tmp.1 71 12 21 ];
+    %tmp.2 = 60;
+    %tmp.3 = div %tmp.1 %tmp.2;
+    lputv %h.1 %tmp.3;
+    symbol [ h %h.1 71 8 9 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 72 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    %m.2 = local;
+    symbol [ m %m.2 72 8 9 ];
+    %tmp.4 = lgetv %totalMins;
+    symbol [ totalMins %tmp.4 72 12 21 ];
+    %tmp.5 = 60;
+    %tmp.6 = mod %tmp.4 %tmp.5;
+    lputv %m.2 %tmp.6;
+    symbol [ m %m.2 72 8 9 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 73 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    %suffix.3 = local;
+    symbol [ suffix %suffix.3 73 8 14 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_begin:
+    %tmp.7 = lgetv %h.1;
+    symbol [ h %tmp.7 73 18 19 ];
+    %tmp.8 = 12;
+    %tmp.9 = gte %tmp.7 %tmp.8;
+    bf %tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_true:
+    %tmp.10 = "PM";
+    push %tmp.10;
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false:
+    %tmp.11 = "AM";
+    push %tmp.11;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end:
+    %tmp.12 = phi [%tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_begin] [%tmp.10 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_true] [%tmp.11 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false] [%tmp.12 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end];
+    lputv %suffix.3 %tmp.12;
+    symbol [ suffix %suffix.3 73 8 14 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 74 4 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_stmt:
+    %tmp.13 = lgetv %h.1;
+    symbol [ h %tmp.13 74 8 9 ];
+    %tmp.14 = 12;
+    %tmp.15 = gt %tmp.13 %tmp.14;
+    bf %tmp.15 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_16_74_30_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 74 18 ]
+    %tmp.16 = lgetv %h.1;
+    symbol [ h %tmp.16 74 22 23 ];
+    %tmp.17 = 12;
+    %tmp.18 = sub %tmp.16 %tmp.17;
+    lputv %h.1 %tmp.18;
+    symbol [ h %h.1 74 18 19 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_16_74_30_stop:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 75 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    %mStr.4 = local;
+    symbol [ mStr %mStr.4 75 8 12 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_begin:
+    %tmp.19 = lgetv %m.2;
+    symbol [ m %tmp.19 75 16 17 ];
+    %tmp.20 = 10;
+    %tmp.21 = lt %tmp.19 %tmp.20;
+    bf %tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_true:
+    %tmp.22 = "0";
+    %tmp.23 = lgetv %m.2;
+    symbol [ m %tmp.23 75 33 34 ];
+    %tmp.24 = add %tmp.22 %tmp.23;
+    push %tmp.24;
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false:
+    %tmp.25 = lgetv %m.2;
+    symbol [ m %tmp.25 75 38 39 ];
+    symbol [ toString %tmp.26 75 40 48 ];
+    %tmp.26 = getv function %tmp.25 :toString;
+    %tmp.27 = invoke %tmp.25 %tmp.26();
+    push %tmp.27;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end:
+    %tmp.28 = phi [%tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_begin] [%tmp.24 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_true] [%tmp.27 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false] [%tmp.28 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end];
+    lputv %mStr.4 %tmp.28;
+    symbol [ mStr %mStr.4 75 8 12 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 76 4 ]
+    %tmp.29 = lgetv %h.1;
+    symbol [ h %tmp.29 76 11 12 ];
+    symbol [ toString %tmp.30 76 13 21 ];
+    %tmp.30 = getv function %tmp.29 :toString;
+    %tmp.31 = invoke %tmp.29 %tmp.30();
+    %tmp.32 = ":";
+    %tmp.33 = add %tmp.31 %tmp.32;
+    %tmp.34 = lgetv %mStr.4;
+    symbol [ mStr %tmp.34 76 32 36 ];
+    %tmp.35 = add %tmp.33 %tmp.34;
+    %tmp.36 = " ";
+    %tmp.37 = add %tmp.35 %tmp.36;
+    %tmp.38 = lgetv %suffix.3;
+    symbol [ suffix %tmp.38 76 45 51 ];
+    %tmp.39 = add %tmp.37 %tmp.38;
+    ret %tmp.39;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop:
 }
 [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 1; ]
 <init> {
