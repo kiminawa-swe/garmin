@@ -13,9 +13,9 @@ class garminApp extends Application.AppBase {
     function onStop(state) {
     }
 
-    // Main view opened when tapping the widget
+    // Return BOTH the main view and the button delegate here
     function getInitialView() {
-        return [ new garminView() ];
+        return [ new garminView(), new ShuttleDelegate() ];
     }
 
     // Glance view shown in the watch's widget roll

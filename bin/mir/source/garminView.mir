@@ -4,649 +4,2181 @@ using Toybox.WatchUi;
 using Toybox.System;
 [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Graphics,3,13,21]; ]
 using Toybox.Graphics;
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; @symbol_classdef = [ShuttleGlanceView,6,6,23]; @symbol_extends<0> = [WatchUi,6,32,39]; @symbol_extends<1> = [GlanceView,6,40,50]; ]
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Time,4,13,17]; ]
+using Toybox.Time;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Time,5,13,17]; @symbol_usingdef<2> = [Gregorian,5,18,27]; ]
+using Toybox.Time.Gregorian;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 7; @position = 4; @symbol_vardef = [currentRouteIndex,7,4,21]; ]
+var currentRouteIndex = 0;
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 9; @symbol_classdef = [ShuttleGlanceView,9,6,23]; @symbol_extends<0> = [WatchUi,9,32,39]; @symbol_extends<1> = [GlanceView,9,40,50]; ]
 class ShuttleGlanceView extends WatchUi.GlanceView {
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 9; ]
     <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 6; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 9; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; ]
     function initialize() as Void {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_7_26_9_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 8 8 ]
-        symbol [ GlanceView %tmp.2 8 8 18 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_10_26_12_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 11 8 ]
+        symbol [ GlanceView %tmp.2 11 8 18 ];
         %tmp.2 = getv ? :GlanceView;
-        symbol [ initialize %tmp.3 8 19 29 ];
+        symbol [ initialize %tmp.3 11 19 29 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_7_26_9_4_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_10_26_12_4_stop:
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 11; @symbol_functiondef = [onUpdate,11,13,21]; @symbol_param<0> = [dc,11,22,24]; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 14; @symbol_functiondef = [onUpdate,14,13,21]; @symbol_param<0> = [dc,14,22,24]; ]
     function onUpdate(dc) {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 12 8 ]
-        %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 12 8 10 ];
-        symbol [ setColor %tmp.2 12 11 19 ];
-        %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ Graphics %tmp.3 12 20 28 ];
-        %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.4 12 29 40 ];
-        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
-        symbol [ Graphics %tmp.5 12 42 50 ];
-        %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.6 12 51 68 ];
-        %tmp.6 = getv %tmp.5 :COLOR_TRANSPARENT;
-        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 13 8 ]
-        %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 13 8 10 ];
-        symbol [ drawText %tmp.8 13 11 19 ];
-        %tmp.8 = getv function %tmp.7 :drawText;
-        %tmp.9 = 0;
-        %tmp.10 = 2;
-        symbol [ Graphics %tmp.11 13 26 34 ];
-        %tmp.11 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.12 13 35 45 ];
-        %tmp.12 = getv %tmp.11 :FONT_XTINY;
-        %tmp.13 = "UTM Shuttle (E1)";
-        symbol [ Graphics %tmp.14 13 67 75 ];
-        %tmp.14 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.15 13 76 93 ];
-        %tmp.15 = getv %tmp.14 :TEXT_JUSTIFY_LEFT;
-        invoke %tmp.7 %tmp.8(%tmp.9, %tmp.10, %tmp.12, %tmp.13, %tmp.15);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_start:
 [ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 15 8 ]
-        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_stop" ]
-        %nextBus.1 = local;
-        symbol [ nextBus %nextBus.1 15 12 19 ];
-        %tmp.16 = self;
-        symbol [ getNextBusInfo %tmp.17 15 22 36 ];
-        %tmp.17 = getv function %tmp.16 :getNextBusInfo;
-        %tmp.18 = invoke %tmp.16 %tmp.17();
-        lputv %nextBus.1 %tmp.18;
-        symbol [ nextBus %nextBus.1 15 12 19 ];
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_stop" ]
+        %routes.1 = local;
+        symbol [ routes %routes.1 15 12 18 ];
+        %tmp.1 = self;
+        symbol [ getAllRoutes %tmp.2 15 21 33 ];
+        %tmp.2 = getv function %tmp.1 :getAllRoutes;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %routes.1 %tmp.3;
+        symbol [ routes %routes.1 15 12 18 ];
 [ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 16 8 ]
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_stmt:
-        %tmp.19 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.19 16 12 19 ];
-        %tmp.20 = null;
-        %tmp.21 = ne %tmp.19 %tmp.20;
-        bf %tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_else_false;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_true:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_29_18_8_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 17 12 ]
-        %tmp.22 = lgetv %dc;
-        symbol [ dc %tmp.22 17 12 14 ];
-        symbol [ drawText %tmp.23 17 15 23 ];
-        %tmp.23 = getv function %tmp.22 :drawText;
-        %tmp.24 = 0;
-        %tmp.25 = 20;
-        symbol [ Graphics %tmp.26 17 31 39 ];
-        %tmp.26 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.27 17 40 51 ];
-        %tmp.27 = getv %tmp.26 :FONT_MEDIUM;
-        %tmp.28 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.28 17 53 60 ];
-        %tmp.29 = as %tmp.28 { (!Null) };
-        %tmp.31 = const :timeStr;
-        symbol [ timeStr %tmp.31 17 62 69 const ];
-        %tmp.32 = agetv %tmp.29 %tmp.31;
-        %tmp.33 = " (";
-        %tmp.34 = add %tmp.32 %tmp.33;
-        %tmp.35 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.35 17 80 87 ];
-        %tmp.36 = as %tmp.35 { (!Null) };
-        %tmp.38 = const :countdown;
-        symbol [ countdown %tmp.38 17 89 98 const ];
-        %tmp.39 = agetv %tmp.36 %tmp.38;
-        %tmp.40 = add %tmp.34 %tmp.39;
-        %tmp.41 = "m)";
-        %tmp.42 = add %tmp.40 %tmp.41;
-        symbol [ Graphics %tmp.43 17 108 116 ];
-        %tmp.43 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.44 17 117 134 ];
-        %tmp.44 = getv %tmp.43 :TEXT_JUSTIFY_LEFT;
-        invoke %tmp.22 %tmp.23(%tmp.24, %tmp.25, %tmp.27, %tmp.42, %tmp.44);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_29_18_8_stop:
-        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_else_false:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_18_15_20_8_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 19 12 ]
-        %tmp.45 = lgetv %dc;
-        symbol [ dc %tmp.45 19 12 14 ];
-        symbol [ drawText %tmp.46 19 15 23 ];
-        %tmp.46 = getv function %tmp.45 :drawText;
-        %tmp.47 = 0;
-        %tmp.48 = 20;
-        symbol [ Graphics %tmp.49 19 31 39 ];
-        %tmp.49 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.50 19 40 51 ];
-        %tmp.50 = getv %tmp.49 :FONT_MEDIUM;
-        %tmp.51 = "No more buses today";
-        symbol [ Graphics %tmp.52 19 76 84 ];
-        %tmp.52 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_LEFT %tmp.53 19 85 102 ];
-        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_LEFT;
-        invoke %tmp.45 %tmp.46(%tmp.47, %tmp.48, %tmp.50, %tmp.51, %tmp.53);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_18_15_20_8_stop:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_16_8_20_8_if_end:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_11_26_21_4_stop:
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_stop" ]
+        %route.2 = local;
+        symbol [ route %route.2 16 12 17 ];
+        %tmp.4 = lgetv %routes.1;
+        symbol [ routes %tmp.4 16 20 26 ];
+        symbol [ currentRouteIndex %tmp.6 16 27 44 ];
+        %tmp.6 = getv ? :currentRouteIndex;
+        %tmp.7 = agetv %tmp.4 %tmp.6;
+        lputv %route.2 %tmp.7;
+        symbol [ route %route.2 16 12 17 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 18 8 ]
+        %tmp.8 = lgetv %dc;
+        symbol [ dc %tmp.8 18 8 10 ];
+        symbol [ setColor %tmp.9 18 11 19 ];
+        %tmp.9 = getv function %tmp.8 :setColor;
+        symbol [ Graphics %tmp.10 18 20 28 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.11 18 29 40 ];
+        %tmp.11 = getv %tmp.10 :COLOR_WHITE;
+        symbol [ Graphics %tmp.12 18 42 50 ];
+        %tmp.12 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.13 18 51 68 ];
+        %tmp.13 = getv %tmp.12 :COLOR_TRANSPARENT;
+        invoke %tmp.8 %tmp.9(%tmp.11, %tmp.13);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 19 8 ]
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 19 8 10 ];
+        symbol [ drawText %tmp.15 19 11 19 ];
+        %tmp.15 = getv function %tmp.14 :drawText;
+        %tmp.16 = 0;
+        %tmp.17 = 2;
+        symbol [ Graphics %tmp.18 19 26 34 ];
+        %tmp.18 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.19 19 35 45 ];
+        %tmp.19 = getv %tmp.18 :FONT_XTINY;
+        %tmp.20 = lgetv %route.2;
+        symbol [ route %tmp.20 19 47 52 ];
+        %tmp.22 = const :name;
+        symbol [ name %tmp.22 19 54 58 const ];
+        %tmp.23 = agetv %tmp.20 %tmp.22;
+        symbol [ Graphics %tmp.24 19 61 69 ];
+        %tmp.24 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.25 19 70 87 ];
+        %tmp.25 = getv %tmp.24 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.14 %tmp.15(%tmp.16, %tmp.17, %tmp.19, %tmp.23, %tmp.25);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 21 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_stop" ]
+        %nextBus.3 = local;
+        symbol [ nextBus %nextBus.3 21 12 19 ];
+        %tmp.26 = self;
+        symbol [ getNextBusInfo %tmp.27 21 22 36 ];
+        %tmp.27 = getv function %tmp.26 :getNextBusInfo;
+        %tmp.28 = lgetv %route.2;
+        symbol [ route %tmp.28 21 37 42 ];
+        %tmp.29 = invoke %tmp.26 %tmp.27(%tmp.28);
+        lputv %nextBus.3 %tmp.29;
+        symbol [ nextBus %nextBus.3 21 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 22 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_stmt:
+        %tmp.30 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.30 22 12 19 ];
+        %tmp.31 = null;
+        %tmp.32 = ne %tmp.30 %tmp.31;
+        bf %tmp.32 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_29_24_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 23 12 ]
+        %tmp.33 = lgetv %dc;
+        symbol [ dc %tmp.33 23 12 14 ];
+        symbol [ drawText %tmp.34 23 15 23 ];
+        %tmp.34 = getv function %tmp.33 :drawText;
+        %tmp.35 = 0;
+        %tmp.36 = 20;
+        symbol [ Graphics %tmp.37 23 31 39 ];
+        %tmp.37 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.38 23 40 51 ];
+        %tmp.38 = getv %tmp.37 :FONT_MEDIUM;
+        %tmp.39 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.39 23 53 60 ];
+        %tmp.40 = as %tmp.39 { (!Null) };
+        %tmp.42 = const :timeStr;
+        symbol [ timeStr %tmp.42 23 62 69 const ];
+        %tmp.43 = agetv %tmp.40 %tmp.42;
+        %tmp.44 = " (";
+        %tmp.45 = add %tmp.43 %tmp.44;
+        %tmp.46 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.46 23 80 87 ];
+        %tmp.47 = as %tmp.46 { (!Null) };
+        %tmp.49 = const :countdown;
+        symbol [ countdown %tmp.49 23 89 98 const ];
+        %tmp.50 = agetv %tmp.47 %tmp.49;
+        %tmp.51 = add %tmp.45 %tmp.50;
+        %tmp.52 = "m)";
+        %tmp.53 = add %tmp.51 %tmp.52;
+        symbol [ Graphics %tmp.54 23 108 116 ];
+        %tmp.54 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.55 23 117 134 ];
+        %tmp.55 = getv %tmp.54 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.33 %tmp.34(%tmp.35, %tmp.36, %tmp.38, %tmp.53, %tmp.55);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_29_24_8_stop:
+        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_else_false:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_15_26_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 25 12 ]
+        %tmp.56 = lgetv %dc;
+        symbol [ dc %tmp.56 25 12 14 ];
+        symbol [ drawText %tmp.57 25 15 23 ];
+        %tmp.57 = getv function %tmp.56 :drawText;
+        %tmp.58 = 0;
+        %tmp.59 = 20;
+        symbol [ Graphics %tmp.60 25 31 39 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.61 25 40 51 ];
+        %tmp.61 = getv %tmp.60 :FONT_MEDIUM;
+        %tmp.62 = "No more buses";
+        symbol [ Graphics %tmp.63 25 70 78 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.64 25 79 96 ];
+        %tmp.64 = getv %tmp.63 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.56 %tmp.57(%tmp.58, %tmp.59, %tmp.61, %tmp.62, %tmp.64);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_24_15_26_8_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_22_8_26_8_if_end:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_14_26_27_4_stop:
     }
 }
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; @symbol_classdef = [garminView,25,6,16]; @symbol_extends<0> = [WatchUi,25,25,32]; @symbol_extends<1> = [View,25,33,37]; ]
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 30; @symbol_classdef = [garminView,30,6,16]; @symbol_extends<0> = [WatchUi,30,25,32]; @symbol_extends<1> = [View,30,33,37]; ]
 class garminView extends WatchUi.View {
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 30; ]
     <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 25; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 30; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 26; @symbol_functiondef = [initialize,26,13,23]; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 31; @symbol_functiondef = [initialize,31,13,23]; ]
     function initialize() as Void {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_26_26_28_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 27 8 ]
-        symbol [ View %tmp.2 27 8 12 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_31_26_33_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 32 8 ]
+        symbol [ View %tmp.2 32 8 12 ];
         %tmp.2 = getv ? :View;
-        symbol [ initialize %tmp.3 27 13 23 ];
+        symbol [ initialize %tmp.3 32 13 23 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_26_26_28_4_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_31_26_33_4_stop:
     }
-    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 30; @symbol_functiondef = [onUpdate,30,13,21]; @symbol_param<0> = [dc,30,22,24]; ]
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 35; @symbol_functiondef = [onUpdate,35,13,21]; @symbol_param<0> = [dc,35,22,24]; ]
     function onUpdate(dc) {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 31 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 36 8 ]
         %tmp.1 = lgetv %dc;
-        symbol [ dc %tmp.1 31 8 10 ];
-        symbol [ setColor %tmp.2 31 11 19 ];
+        symbol [ dc %tmp.1 36 8 10 ];
+        symbol [ setColor %tmp.2 36 11 19 ];
         %tmp.2 = getv function %tmp.1 :setColor;
-        symbol [ Graphics %tmp.3 31 20 28 ];
+        symbol [ Graphics %tmp.3 36 20 28 ];
         %tmp.3 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.4 31 29 40 ];
+        symbol [ COLOR_BLACK %tmp.4 36 29 40 ];
         %tmp.4 = getv %tmp.3 :COLOR_BLACK;
-        symbol [ Graphics %tmp.5 31 42 50 ];
+        symbol [ Graphics %tmp.5 36 42 50 ];
         %tmp.5 = getm $.Toybox.Graphics;
-        symbol [ COLOR_BLACK %tmp.6 31 51 62 ];
+        symbol [ COLOR_BLACK %tmp.6 36 51 62 ];
         %tmp.6 = getv %tmp.5 :COLOR_BLACK;
         invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 32 8 ]
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 37 8 ]
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 32 8 10 ];
-        symbol [ clear %tmp.8 32 11 16 ];
+        symbol [ dc %tmp.7 37 8 10 ];
+        symbol [ clear %tmp.8 37 11 16 ];
         %tmp.8 = getv function %tmp.7 :clear;
         invoke %tmp.7 %tmp.8();
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 34 8 ]
-        %tmp.9 = lgetv %dc;
-        symbol [ dc %tmp.9 34 8 10 ];
-        symbol [ setColor %tmp.10 34 11 19 ];
-        %tmp.10 = getv function %tmp.9 :setColor;
-        symbol [ Graphics %tmp.11 34 20 28 ];
-        %tmp.11 = getm $.Toybox.Graphics;
-        symbol [ COLOR_WHITE %tmp.12 34 29 40 ];
-        %tmp.12 = getv %tmp.11 :COLOR_WHITE;
-        symbol [ Graphics %tmp.13 34 42 50 ];
-        %tmp.13 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.14 34 51 68 ];
-        %tmp.14 = getv %tmp.13 :COLOR_TRANSPARENT;
-        invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14);
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 35 8 ]
-        %tmp.15 = lgetv %dc;
-        symbol [ dc %tmp.15 35 8 10 ];
-        symbol [ drawText %tmp.16 35 11 19 ];
-        %tmp.16 = getv function %tmp.15 :drawText;
-        %tmp.17 = lgetv %dc;
-        symbol [ dc %tmp.17 35 20 22 ];
-        symbol [ getWidth %tmp.18 35 23 31 ];
-        %tmp.18 = getv function %tmp.17 :getWidth;
-        %tmp.19 = invoke %tmp.17 %tmp.18();
-        %tmp.20 = 2;
-        %tmp.21 = div %tmp.19 %tmp.20;
-        %tmp.22 = 15;
-        symbol [ Graphics %tmp.23 35 43 51 ];
-        %tmp.23 = getm $.Toybox.Graphics;
-        symbol [ FONT_MEDIUM %tmp.24 35 52 63 ];
-        %tmp.24 = getv %tmp.23 :FONT_MEDIUM;
-        %tmp.25 = "KDOJ -> Cluster";
-        symbol [ Graphics %tmp.26 35 84 92 ];
-        %tmp.26 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.27 35 93 112 ];
-        %tmp.27 = getv %tmp.26 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.15 %tmp.16(%tmp.21, %tmp.22, %tmp.24, %tmp.25, %tmp.27);
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 37 8 ]
-        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_stop" ]
-        %nextBus.1 = local;
-        symbol [ nextBus %nextBus.1 37 12 19 ];
-        %tmp.28 = self;
-        symbol [ getNextBusInfo %tmp.29 37 22 36 ];
-        %tmp.29 = getv function %tmp.28 :getNextBusInfo;
-        %tmp.30 = invoke %tmp.28 %tmp.29();
-        lputv %nextBus.1 %tmp.30;
-        symbol [ nextBus %nextBus.1 37 12 19 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 38 8 ]
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_stmt:
-        %tmp.31 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.31 38 12 19 ];
-        %tmp.32 = null;
-        %tmp.33 = ne %tmp.31 %tmp.32;
-        bf %tmp.33 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_else_false;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_true:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_29_41_8_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 39 12 ]
-        %tmp.34 = lgetv %dc;
-        symbol [ dc %tmp.34 39 12 14 ];
-        symbol [ drawText %tmp.35 39 15 23 ];
-        %tmp.35 = getv function %tmp.34 :drawText;
-        %tmp.36 = lgetv %dc;
-        symbol [ dc %tmp.36 39 24 26 ];
-        symbol [ getWidth %tmp.37 39 27 35 ];
-        %tmp.37 = getv function %tmp.36 :getWidth;
-        %tmp.38 = invoke %tmp.36 %tmp.37();
-        %tmp.39 = 2;
-        %tmp.40 = div %tmp.38 %tmp.39;
-        %tmp.41 = 60;
-        symbol [ Graphics %tmp.42 39 47 55 ];
-        %tmp.42 = getm $.Toybox.Graphics;
-        symbol [ FONT_LARGE %tmp.43 39 56 66 ];
-        %tmp.43 = getv %tmp.42 :FONT_LARGE;
-        %tmp.44 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.44 39 68 75 ];
-        %tmp.45 = as %tmp.44 { (!Null) };
-        %tmp.47 = const :timeStr;
-        symbol [ timeStr %tmp.47 39 77 84 const ];
-        %tmp.48 = agetv %tmp.45 %tmp.47;
-        symbol [ Graphics %tmp.49 39 87 95 ];
-        %tmp.49 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.50 39 96 115 ];
-        %tmp.50 = getv %tmp.49 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.34 %tmp.35(%tmp.40, %tmp.41, %tmp.43, %tmp.48, %tmp.50);
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 40 12 ]
-        %tmp.51 = lgetv %dc;
-        symbol [ dc %tmp.51 40 12 14 ];
-        symbol [ drawText %tmp.52 40 15 23 ];
-        %tmp.52 = getv function %tmp.51 :drawText;
-        %tmp.53 = lgetv %dc;
-        symbol [ dc %tmp.53 40 24 26 ];
-        symbol [ getWidth %tmp.54 40 27 35 ];
-        %tmp.54 = getv function %tmp.53 :getWidth;
-        %tmp.55 = invoke %tmp.53 %tmp.54();
-        %tmp.56 = 2;
-        %tmp.57 = div %tmp.55 %tmp.56;
-        %tmp.58 = 110;
-        symbol [ Graphics %tmp.59 40 48 56 ];
-        %tmp.59 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.60 40 57 67 ];
-        %tmp.60 = getv %tmp.59 :FONT_SMALL;
-        %tmp.61 = "In ";
-        %tmp.62 = lgetv %nextBus.1;
-        symbol [ nextBus %tmp.62 40 77 84 ];
-        %tmp.63 = as %tmp.62 { (!Null) };
-        %tmp.65 = const :countdown;
-        symbol [ countdown %tmp.65 40 86 95 const ];
-        %tmp.66 = agetv %tmp.63 %tmp.65;
-        %tmp.67 = add %tmp.61 %tmp.66;
-        %tmp.68 = " minutes";
-        %tmp.69 = add %tmp.67 %tmp.68;
-        symbol [ Graphics %tmp.70 40 111 119 ];
-        %tmp.70 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.71 40 120 139 ];
-        %tmp.71 = getv %tmp.70 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.51 %tmp.52(%tmp.57, %tmp.58, %tmp.60, %tmp.69, %tmp.71);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_29_41_8_stop:
-        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_else_false:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_41_15_43_8_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 42 12 ]
-        %tmp.72 = lgetv %dc;
-        symbol [ dc %tmp.72 42 12 14 ];
-        symbol [ drawText %tmp.73 42 15 23 ];
-        %tmp.73 = getv function %tmp.72 :drawText;
-        %tmp.74 = lgetv %dc;
-        symbol [ dc %tmp.74 42 24 26 ];
-        symbol [ getWidth %tmp.75 42 27 35 ];
-        %tmp.75 = getv function %tmp.74 :getWidth;
-        %tmp.76 = invoke %tmp.74 %tmp.75();
-        %tmp.77 = 2;
-        %tmp.78 = div %tmp.76 %tmp.77;
-        %tmp.79 = 70;
-        symbol [ Graphics %tmp.80 42 47 55 ];
-        %tmp.80 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.81 42 56 66 ];
-        %tmp.81 = getv %tmp.80 :FONT_SMALL;
-        %tmp.82 = "Service Ended";
-        symbol [ Graphics %tmp.83 42 85 93 ];
-        %tmp.83 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.84 42 94 113 ];
-        %tmp.84 = getv %tmp.83 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.72 %tmp.73(%tmp.78, %tmp.79, %tmp.81, %tmp.82, %tmp.84);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_41_15_43_8_stop:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_38_8_43_8_if_end:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 45 8 ]
-        %tmp.85 = lgetv %dc;
-        symbol [ dc %tmp.85 45 8 10 ];
-        symbol [ drawText %tmp.86 45 11 19 ];
-        %tmp.86 = getv function %tmp.85 :drawText;
-        %tmp.87 = lgetv %dc;
-        symbol [ dc %tmp.87 45 20 22 ];
-        symbol [ getWidth %tmp.88 45 23 31 ];
-        %tmp.88 = getv function %tmp.87 :getWidth;
-        %tmp.89 = invoke %tmp.87 %tmp.88();
-        %tmp.90 = 2;
-        %tmp.91 = div %tmp.89 %tmp.90;
-        %tmp.92 = 170;
-        symbol [ Graphics %tmp.93 45 44 52 ];
-        %tmp.93 = getm $.Toybox.Graphics;
-        symbol [ FONT_XTINY %tmp.94 45 53 63 ];
-        %tmp.94 = getv %tmp.93 :FONT_XTINY;
-        %tmp.95 = "Press Back to Exit";
-        symbol [ Graphics %tmp.96 45 87 95 ];
-        %tmp.96 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.97 45 96 115 ];
-        %tmp.97 = getv %tmp.96 :TEXT_JUSTIFY_CENTER;
-        invoke %tmp.85 %tmp.86(%tmp.91, %tmp.92, %tmp.94, %tmp.95, %tmp.97);
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_30_26_46_4_stop:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 39 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_stop" ]
+        %routes.1 = local;
+        symbol [ routes %routes.1 39 12 18 ];
+        %tmp.9 = self;
+        symbol [ getAllRoutes %tmp.10 39 21 33 ];
+        %tmp.10 = getv function %tmp.9 :getAllRoutes;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        lputv %routes.1 %tmp.11;
+        symbol [ routes %routes.1 39 12 18 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 40 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_stop" ]
+        %route.2 = local;
+        symbol [ route %route.2 40 12 17 ];
+        %tmp.12 = lgetv %routes.1;
+        symbol [ routes %tmp.12 40 20 26 ];
+        symbol [ currentRouteIndex %tmp.14 40 27 44 ];
+        %tmp.14 = getv ? :currentRouteIndex;
+        %tmp.15 = agetv %tmp.12 %tmp.14;
+        lputv %route.2 %tmp.15;
+        symbol [ route %route.2 40 12 17 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 42 8 ]
+        %tmp.16 = lgetv %dc;
+        symbol [ dc %tmp.16 42 8 10 ];
+        symbol [ setColor %tmp.17 42 11 19 ];
+        %tmp.17 = getv function %tmp.16 :setColor;
+        symbol [ Graphics %tmp.18 42 20 28 ];
+        %tmp.18 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.19 42 29 40 ];
+        %tmp.19 = getv %tmp.18 :COLOR_WHITE;
+        symbol [ Graphics %tmp.20 42 42 50 ];
+        %tmp.20 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.21 42 51 68 ];
+        %tmp.21 = getv %tmp.20 :COLOR_TRANSPARENT;
+        invoke %tmp.16 %tmp.17(%tmp.19, %tmp.21);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 43 8 ]
+        %tmp.22 = lgetv %dc;
+        symbol [ dc %tmp.22 43 8 10 ];
+        symbol [ drawText %tmp.23 43 11 19 ];
+        %tmp.23 = getv function %tmp.22 :drawText;
+        %tmp.24 = lgetv %dc;
+        symbol [ dc %tmp.24 43 20 22 ];
+        symbol [ getWidth %tmp.25 43 23 31 ];
+        %tmp.25 = getv function %tmp.24 :getWidth;
+        %tmp.26 = invoke %tmp.24 %tmp.25();
+        %tmp.27 = 2;
+        %tmp.28 = div %tmp.26 %tmp.27;
+        %tmp.29 = 6;
+        symbol [ Graphics %tmp.30 43 42 50 ];
+        %tmp.30 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.31 43 51 61 ];
+        %tmp.31 = getv %tmp.30 :FONT_XTINY;
+        %tmp.32 = lgetv %route.2;
+        symbol [ route %tmp.32 43 63 68 ];
+        %tmp.34 = const :name;
+        symbol [ name %tmp.34 43 70 74 const ];
+        %tmp.35 = agetv %tmp.32 %tmp.34;
+        symbol [ Graphics %tmp.36 43 77 85 ];
+        %tmp.36 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.37 43 86 105 ];
+        %tmp.37 = getv %tmp.36 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.22 %tmp.23(%tmp.28, %tmp.29, %tmp.31, %tmp.35, %tmp.37);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 44 8 ]
+        %tmp.38 = lgetv %dc;
+        symbol [ dc %tmp.38 44 8 10 ];
+        symbol [ drawText %tmp.39 44 11 19 ];
+        %tmp.39 = getv function %tmp.38 :drawText;
+        %tmp.40 = lgetv %dc;
+        symbol [ dc %tmp.40 44 20 22 ];
+        symbol [ getWidth %tmp.41 44 23 31 ];
+        %tmp.41 = getv function %tmp.40 :getWidth;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        %tmp.43 = 2;
+        %tmp.44 = div %tmp.42 %tmp.43;
+        %tmp.45 = 22;
+        symbol [ Graphics %tmp.46 44 43 51 ];
+        %tmp.46 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.47 44 52 62 ];
+        %tmp.47 = getv %tmp.46 :FONT_XTINY;
+        %tmp.48 = lgetv %route.2;
+        symbol [ route %tmp.48 44 64 69 ];
+        %tmp.50 = const :routeDesc;
+        symbol [ routeDesc %tmp.50 44 71 80 const ];
+        %tmp.51 = agetv %tmp.48 %tmp.50;
+        symbol [ Graphics %tmp.52 44 83 91 ];
+        %tmp.52 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.53 44 92 111 ];
+        %tmp.53 = getv %tmp.52 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.38 %tmp.39(%tmp.44, %tmp.45, %tmp.47, %tmp.51, %tmp.53);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 46 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_stop" ]
+        %nextBus.3 = local;
+        symbol [ nextBus %nextBus.3 46 12 19 ];
+        %tmp.54 = self;
+        symbol [ getNextBusInfo %tmp.55 46 22 36 ];
+        %tmp.55 = getv function %tmp.54 :getNextBusInfo;
+        %tmp.56 = lgetv %route.2;
+        symbol [ route %tmp.56 46 37 42 ];
+        %tmp.57 = invoke %tmp.54 %tmp.55(%tmp.56);
+        lputv %nextBus.3 %tmp.57;
+        symbol [ nextBus %nextBus.3 46 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 47 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_stmt:
+        %tmp.58 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.58 47 12 19 ];
+        %tmp.59 = null;
+        %tmp.60 = ne %tmp.58 %tmp.59;
+        bf %tmp.60 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_29_50_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 48 12 ]
+        %tmp.61 = lgetv %dc;
+        symbol [ dc %tmp.61 48 12 14 ];
+        symbol [ drawText %tmp.62 48 15 23 ];
+        %tmp.62 = getv function %tmp.61 :drawText;
+        %tmp.63 = lgetv %dc;
+        symbol [ dc %tmp.63 48 24 26 ];
+        symbol [ getWidth %tmp.64 48 27 35 ];
+        %tmp.64 = getv function %tmp.63 :getWidth;
+        %tmp.65 = invoke %tmp.63 %tmp.64();
+        %tmp.66 = 2;
+        %tmp.67 = div %tmp.65 %tmp.66;
+        %tmp.68 = 55;
+        symbol [ Graphics %tmp.69 48 47 55 ];
+        %tmp.69 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.70 48 56 66 ];
+        %tmp.70 = getv %tmp.69 :FONT_LARGE;
+        %tmp.71 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.71 48 68 75 ];
+        %tmp.72 = as %tmp.71 { (!Null) };
+        %tmp.74 = const :timeStr;
+        symbol [ timeStr %tmp.74 48 77 84 const ];
+        %tmp.75 = agetv %tmp.72 %tmp.74;
+        symbol [ Graphics %tmp.76 48 87 95 ];
+        %tmp.76 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.77 48 96 115 ];
+        %tmp.77 = getv %tmp.76 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.61 %tmp.62(%tmp.67, %tmp.68, %tmp.70, %tmp.75, %tmp.77);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 49 12 ]
+        %tmp.78 = lgetv %dc;
+        symbol [ dc %tmp.78 49 12 14 ];
+        symbol [ drawText %tmp.79 49 15 23 ];
+        %tmp.79 = getv function %tmp.78 :drawText;
+        %tmp.80 = lgetv %dc;
+        symbol [ dc %tmp.80 49 24 26 ];
+        symbol [ getWidth %tmp.81 49 27 35 ];
+        %tmp.81 = getv function %tmp.80 :getWidth;
+        %tmp.82 = invoke %tmp.80 %tmp.81();
+        %tmp.83 = 2;
+        %tmp.84 = div %tmp.82 %tmp.83;
+        %tmp.85 = 100;
+        symbol [ Graphics %tmp.86 49 48 56 ];
+        %tmp.86 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.87 49 57 68 ];
+        %tmp.87 = getv %tmp.86 :FONT_MEDIUM;
+        %tmp.88 = "In ";
+        %tmp.89 = lgetv %nextBus.3;
+        symbol [ nextBus %tmp.89 49 78 85 ];
+        %tmp.90 = as %tmp.89 { (!Null) };
+        %tmp.92 = const :countdown;
+        symbol [ countdown %tmp.92 49 87 96 const ];
+        %tmp.93 = agetv %tmp.90 %tmp.92;
+        %tmp.94 = add %tmp.88 %tmp.93;
+        %tmp.95 = " mins";
+        %tmp.96 = add %tmp.94 %tmp.95;
+        symbol [ Graphics %tmp.97 49 109 117 ];
+        %tmp.97 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.98 49 118 137 ];
+        %tmp.98 = getv %tmp.97 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.78 %tmp.79(%tmp.84, %tmp.85, %tmp.87, %tmp.96, %tmp.98);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_29_50_8_stop:
+        goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_else_false:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_15_52_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 51 12 ]
+        %tmp.99 = lgetv %dc;
+        symbol [ dc %tmp.99 51 12 14 ];
+        symbol [ drawText %tmp.100 51 15 23 ];
+        %tmp.100 = getv function %tmp.99 :drawText;
+        %tmp.101 = lgetv %dc;
+        symbol [ dc %tmp.101 51 24 26 ];
+        symbol [ getWidth %tmp.102 51 27 35 ];
+        %tmp.102 = getv function %tmp.101 :getWidth;
+        %tmp.103 = invoke %tmp.101 %tmp.102();
+        %tmp.104 = 2;
+        %tmp.105 = div %tmp.103 %tmp.104;
+        %tmp.106 = 70;
+        symbol [ Graphics %tmp.107 51 47 55 ];
+        %tmp.107 = getm $.Toybox.Graphics;
+        symbol [ FONT_MEDIUM %tmp.108 51 56 67 ];
+        %tmp.108 = getv %tmp.107 :FONT_MEDIUM;
+        %tmp.109 = "Service Ended";
+        symbol [ Graphics %tmp.110 51 86 94 ];
+        %tmp.110 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.111 51 95 114 ];
+        %tmp.111 = getv %tmp.110 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.99 %tmp.100(%tmp.105, %tmp.106, %tmp.108, %tmp.109, %tmp.111);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_15_52_8_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_47_8_52_8_if_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 54 8 ]
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 54 8 10 ];
+        symbol [ drawText %tmp.113 54 11 19 ];
+        %tmp.113 = getv function %tmp.112 :drawText;
+        %tmp.114 = lgetv %dc;
+        symbol [ dc %tmp.114 54 20 22 ];
+        symbol [ getWidth %tmp.115 54 23 31 ];
+        %tmp.115 = getv function %tmp.114 :getWidth;
+        %tmp.116 = invoke %tmp.114 %tmp.115();
+        %tmp.117 = 2;
+        %tmp.118 = div %tmp.116 %tmp.117;
+        %tmp.119 = 146;
+        symbol [ Graphics %tmp.120 54 44 52 ];
+        %tmp.120 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.121 54 53 63 ];
+        %tmp.121 = getv %tmp.120 :FONT_XTINY;
+        %tmp.122 = "[UP/DOWN] Switch Stop";
+        symbol [ Graphics %tmp.123 54 90 98 ];
+        %tmp.123 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.124 54 99 118 ];
+        %tmp.124 = getv %tmp.123 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.112 %tmp.113(%tmp.118, %tmp.119, %tmp.121, %tmp.122, %tmp.124);
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 55 8 ]
+        %tmp.125 = lgetv %dc;
+        symbol [ dc %tmp.125 55 8 10 ];
+        symbol [ drawText %tmp.126 55 11 19 ];
+        %tmp.126 = getv function %tmp.125 :drawText;
+        %tmp.127 = lgetv %dc;
+        symbol [ dc %tmp.127 55 20 22 ];
+        symbol [ getWidth %tmp.128 55 23 31 ];
+        %tmp.128 = getv function %tmp.127 :getWidth;
+        %tmp.129 = invoke %tmp.127 %tmp.128();
+        %tmp.130 = 2;
+        %tmp.131 = div %tmp.129 %tmp.130;
+        %tmp.132 = 170;
+        symbol [ Graphics %tmp.133 55 44 52 ];
+        %tmp.133 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.134 55 53 63 ];
+        %tmp.134 = getv %tmp.133 :FONT_XTINY;
+        %tmp.135 = "Back to Exit";
+        symbol [ Graphics %tmp.136 55 81 89 ];
+        %tmp.136 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.137 55 90 109 ];
+        %tmp.137 = getv %tmp.136 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.125 %tmp.126(%tmp.131, %tmp.132, %tmp.134, %tmp.135, %tmp.137);
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_35_26_56_4_stop:
     }
 }
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 50; @symbol_functiondef = [getNextBusInfo,50,9,23]; ]
-function getNextBusInfo() {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 52 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
-    %schedule.1 = local;
-    symbol [ schedule %schedule.1 52 8 16 ];
-    %tmp.1 = newa 20;
-    %tmp.2 = 420;
-    %tmp.3 = dup %tmp.1;
-    %tmp.4 = aputv %tmp.3 0 %tmp.2;
-    %tmp.5 = 450;
-    %tmp.6 = dup %tmp.4;
-    %tmp.7 = aputv %tmp.6 1 %tmp.5;
-    %tmp.8 = 480;
-    %tmp.9 = dup %tmp.7;
-    %tmp.10 = aputv %tmp.9 2 %tmp.8;
-    %tmp.11 = 510;
-    %tmp.12 = dup %tmp.10;
-    %tmp.13 = aputv %tmp.12 3 %tmp.11;
-    %tmp.14 = 540;
-    %tmp.15 = dup %tmp.13;
-    %tmp.16 = aputv %tmp.15 4 %tmp.14;
-    %tmp.17 = 570;
-    %tmp.18 = dup %tmp.16;
-    %tmp.19 = aputv %tmp.18 5 %tmp.17;
-    %tmp.20 = 660;
-    %tmp.21 = dup %tmp.19;
-    %tmp.22 = aputv %tmp.21 6 %tmp.20;
-    %tmp.23 = 690;
-    %tmp.24 = dup %tmp.22;
-    %tmp.25 = aputv %tmp.24 7 %tmp.23;
-    %tmp.26 = 720;
-    %tmp.27 = dup %tmp.25;
-    %tmp.28 = aputv %tmp.27 8 %tmp.26;
-    %tmp.29 = 750;
-    %tmp.30 = dup %tmp.28;
-    %tmp.31 = aputv %tmp.30 9 %tmp.29;
-    %tmp.32 = 780;
-    %tmp.33 = dup %tmp.31;
-    %tmp.34 = aputv %tmp.33 10 %tmp.32;
-    %tmp.35 = 810;
-    %tmp.36 = dup %tmp.34;
-    %tmp.37 = aputv %tmp.36 11 %tmp.35;
-    %tmp.38 = 840;
-    %tmp.39 = dup %tmp.37;
-    %tmp.40 = aputv %tmp.39 12 %tmp.38;
-    %tmp.41 = 870;
-    %tmp.42 = dup %tmp.40;
-    %tmp.43 = aputv %tmp.42 13 %tmp.41;
-    %tmp.44 = 900;
-    %tmp.45 = dup %tmp.43;
-    %tmp.46 = aputv %tmp.45 14 %tmp.44;
-    %tmp.47 = 960;
-    %tmp.48 = dup %tmp.46;
-    %tmp.49 = aputv %tmp.48 15 %tmp.47;
-    %tmp.50 = 990;
-    %tmp.51 = dup %tmp.49;
-    %tmp.52 = aputv %tmp.51 16 %tmp.50;
-    %tmp.53 = 1020;
-    %tmp.54 = dup %tmp.52;
-    %tmp.55 = aputv %tmp.54 17 %tmp.53;
-    %tmp.56 = 1050;
-    %tmp.57 = dup %tmp.55;
-    %tmp.58 = aputv %tmp.57 18 %tmp.56;
-    %tmp.59 = 1080;
-    %tmp.60 = dup %tmp.58;
-    %tmp.61 = aputv %tmp.60 19 %tmp.59;
-    lputv %schedule.1 %tmp.61;
-    symbol [ schedule %schedule.1 52 8 16 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 54 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
-    %clock.2 = local;
-    symbol [ clock %clock.2 54 8 13 ];
-    symbol [ System %tmp.62 54 16 22 ];
-    %tmp.62 = getm $.Toybox.System;
-    symbol [ getClockTime %tmp.63 54 23 35 ];
-    %tmp.63 = getv function %tmp.62 :getClockTime;
-    %tmp.64 = invoke %tmp.62 %tmp.63();
-    lputv %clock.2 %tmp.64;
-    symbol [ clock %clock.2 54 8 13 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 55 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop" ]
-    %currentMins.3 = local;
-    symbol [ currentMins %currentMins.3 55 8 19 ];
-    %tmp.65 = lgetv %clock.2;
-    symbol [ clock %tmp.65 55 23 28 ];
-    symbol [ hour %tmp.66 55 29 33 ];
-    %tmp.66 = getv %tmp.65 :hour;
-    %tmp.67 = 60;
-    %tmp.68 = mul %tmp.66 %tmp.67;
-    %tmp.69 = lgetv %clock.2;
-    symbol [ clock %tmp.69 55 42 47 ];
-    symbol [ min %tmp.70 55 48 51 ];
-    %tmp.70 = getv %tmp.69 :min;
-    %tmp.71 = add %tmp.68 %tmp.70;
-    lputv %currentMins.3 %tmp.71;
-    symbol [ currentMins %currentMins.3 55 8 19 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 57 4 ]
-    for @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_incr @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_init:
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_begin" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end" ]
-    %i.4 = local;
-    symbol [ i %i.4 57 13 14 ];
-    %tmp.72 = 0;
-    lputv %i.4 %tmp.72;
-    symbol [ i %i.4 57 13 14 ];
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test:
-    %tmp.73 = lgetv %i.4;
-    symbol [ i %tmp.73 57 20 21 ];
-    %tmp.74 = lgetv %schedule.1;
-    symbol [ schedule %tmp.74 57 24 32 ];
-    symbol [ size %tmp.75 57 33 37 ];
-    %tmp.75 = getv function %tmp.74 :size;
-    %tmp.76 = invoke %tmp.74 %tmp.75();
-    %tmp.77 = lt %tmp.73 %tmp.76;
-    bf %tmp.77 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_begin:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 58 8 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_stop" ]
-    %busMins.5 = local;
-    symbol [ busMins %busMins.5 58 12 19 ];
-    %tmp.78 = lgetv %schedule.1;
-    symbol [ schedule %tmp.78 58 22 30 ];
-    %tmp.79 = lgetv %i.4;
-    symbol [ i %tmp.79 58 31 32 ];
-    %tmp.80 = agetv %tmp.78 %tmp.79;
-    lputv %busMins.5 %tmp.80;
-    symbol [ busMins %busMins.5 58 12 19 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 59 8 ]
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_stmt:
-    %tmp.81 = lgetv %busMins.5;
-    symbol [ busMins %tmp.81 59 12 19 ];
-    %tmp.82 = lgetv %currentMins.3;
-    symbol [ currentMins %tmp.82 59 23 34 ];
-    %tmp.83 = gte %tmp.81 %tmp.82;
-    bf %tmp.83 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_true:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 60 12 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_stop" ]
-    %diff.6 = local;
-    symbol [ diff %diff.6 60 16 20 ];
-    %tmp.84 = lgetv %busMins.5;
-    symbol [ busMins %tmp.84 60 23 30 ];
-    %tmp.85 = lgetv %currentMins.3;
-    symbol [ currentMins %tmp.85 60 33 44 ];
-    %tmp.86 = sub %tmp.84 %tmp.85;
-    lputv %diff.6 %tmp.86;
-    symbol [ diff %diff.6 60 16 20 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 61 12 ]
-    %tmp.87 = newd 2;
-    %tmp.89 = const :timeStr;
-    symbol [ timeStr %tmp.89 62 17 24 const ];
-    %tmp.90 = self;
-    symbol [ formatMinutes %tmp.91 62 28 41 ];
-    %tmp.91 = getv function %tmp.90 :formatMinutes;
-    %tmp.92 = lgetv %busMins.5;
-    symbol [ busMins %tmp.92 62 42 49 ];
-    %tmp.93 = invoke %tmp.90 %tmp.91(%tmp.92);
-    %tmp.94 = dup %tmp.87;
-    %tmp.95 = aputv %tmp.94 %tmp.89 %tmp.93;
-    %tmp.97 = const :countdown;
-    symbol [ countdown %tmp.97 63 17 26 const ];
-    %tmp.98 = lgetv %diff.6;
-    symbol [ diff %tmp.98 63 30 34 ];
-    %tmp.99 = dup %tmp.95;
-    %tmp.100 = aputv %tmp.99 %tmp.97 %tmp.98;
-    ret %tmp.100;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_36_65_8_stop:
-    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_59_8_65_8_if_end:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_46_66_4_stop:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_incr:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 57 ]
-    %tmp.103 = lgetv %i.4;
-    symbol [ i %tmp.103 57 41 42 ];
-    %tmp.104 = add %tmp.103 1;
-    lputv %i.4 %tmp.104;
-    symbol [ i %i.4 57 41 42 ];
-    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_test;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_57_4_66_4_for_end:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 67 4 ]
-    %tmp.105 = null;
-    ret %tmp.105;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_50_26_68_0_stop:
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 59; @symbol_classdef = [ShuttleDelegate,59,6,21]; @symbol_extends<0> = [WatchUi,59,30,37]; @symbol_extends<1> = [BehaviorDelegate,59,38,54]; ]
+class ShuttleDelegate extends WatchUi.BehaviorDelegate {
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 59; ]
+    <init> {
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 59; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 60; @symbol_functiondef = [initialize,60,13,23]; ]
+    function initialize() as Void {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_60_26_62_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 61 8 ]
+        symbol [ BehaviorDelegate %tmp.2 61 8 24 ];
+        %tmp.2 = getv ? :BehaviorDelegate;
+        symbol [ initialize %tmp.3 61 25 35 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_60_26_62_4_stop:
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 64; @symbol_functiondef = [onPreviousPage,64,13,27]; ]
+    function onPreviousPage() {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_64_30_69_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 65 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_64_30_69_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_64_30_69_4_stop" ]
+        %total.1 = local;
+        symbol [ total %total.1 65 12 17 ];
+        %tmp.1 = self;
+        symbol [ getAllRoutes %tmp.2 65 20 32 ];
+        %tmp.2 = getv function %tmp.1 :getAllRoutes;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ size %tmp.4 65 35 39 ];
+        %tmp.4 = getv function %tmp.3 :size;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        lputv %total.1 %tmp.5;
+        symbol [ total %total.1 65 12 17 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 66 8 ]
+        symbol [ currentRouteIndex %tmp.7 66 29 46 ];
+        %tmp.7 = getv ? :currentRouteIndex;
+        %tmp.8 = 1;
+        %tmp.9 = sub %tmp.7 %tmp.8;
+        %tmp.10 = lgetv %total.1;
+        symbol [ total %tmp.10 66 53 58 ];
+        %tmp.11 = add %tmp.9 %tmp.10;
+        %tmp.12 = lgetv %total.1;
+        symbol [ total %tmp.12 66 62 67 ];
+        %tmp.13 = mod %tmp.11 %tmp.12;
+        symbol [ currentRouteIndex ? 66 8 25 ];
+        putv self :currentRouteIndex %tmp.13;
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 67 8 ]
+        symbol [ WatchUi %tmp.14 67 8 15 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.15 67 16 29 ];
+        %tmp.15 = getv function %tmp.14 :requestUpdate;
+        invoke %tmp.14 %tmp.15();
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 68 8 ]
+        %tmp.16 = true;
+        ret %tmp.16;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_64_30_69_4_stop:
+    }
+    [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 71; @symbol_functiondef = [onNextPage,71,13,23]; ]
+    function onNextPage() {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_71_26_76_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 72 8 ]
+        [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_71_26_76_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_71_26_76_4_stop" ]
+        %total.1 = local;
+        symbol [ total %total.1 72 12 17 ];
+        %tmp.1 = self;
+        symbol [ getAllRoutes %tmp.2 72 20 32 ];
+        %tmp.2 = getv function %tmp.1 :getAllRoutes;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ size %tmp.4 72 35 39 ];
+        %tmp.4 = getv function %tmp.3 :size;
+        %tmp.5 = invoke %tmp.3 %tmp.4();
+        lputv %total.1 %tmp.5;
+        symbol [ total %total.1 72 12 17 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 73 8 ]
+        symbol [ currentRouteIndex %tmp.7 73 29 46 ];
+        %tmp.7 = getv ? :currentRouteIndex;
+        %tmp.8 = 1;
+        %tmp.9 = add %tmp.7 %tmp.8;
+        %tmp.10 = lgetv %total.1;
+        symbol [ total %tmp.10 73 54 59 ];
+        %tmp.11 = mod %tmp.9 %tmp.10;
+        symbol [ currentRouteIndex ? 73 8 25 ];
+        putv self :currentRouteIndex %tmp.11;
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 74 8 ]
+        symbol [ WatchUi %tmp.12 74 8 15 ];
+        %tmp.12 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.13 74 16 29 ];
+        %tmp.13 = getv function %tmp.12 :requestUpdate;
+        invoke %tmp.12 %tmp.13();
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 75 8 ]
+        %tmp.14 = true;
+        ret %tmp.14;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_71_26_76_4_stop:
+    }
 }
-[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 70; @symbol_functiondef = [formatMinutes,70,9,22]; @symbol_param<0> = [totalMins,70,23,32]; ]
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 79; @symbol_functiondef = [getAllRoutes,79,9,21]; ]
+function getAllRoutes() {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_79_24_175_0_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 80 4 ]
+    %tmp.1 = newa 18;
+    %tmp.2 = newd 3;
+    %tmp.4 = const :name;
+    symbol [ name %tmp.4 83 13 17 const ];
+    %tmp.5 = "Bus C1 (K9/10)";
+    %tmp.6 = dup %tmp.2;
+    %tmp.7 = aputv %tmp.6 %tmp.4 %tmp.5;
+    %tmp.9 = const :routeDesc;
+    symbol [ routeDesc %tmp.9 84 13 22 const ];
+    %tmp.10 = "From Kolej 9/10";
+    %tmp.11 = dup %tmp.7;
+    %tmp.12 = aputv %tmp.11 %tmp.9 %tmp.10;
+    %tmp.14 = const :times;
+    symbol [ times %tmp.14 85 13 18 const ];
+    %tmp.15 = newa 31;
+    %tmp.16 = 420;
+    %tmp.17 = dup %tmp.15;
+    %tmp.18 = aputv %tmp.17 0 %tmp.16;
+    %tmp.19 = 435;
+    %tmp.20 = dup %tmp.18;
+    %tmp.21 = aputv %tmp.20 1 %tmp.19;
+    %tmp.22 = 450;
+    %tmp.23 = dup %tmp.21;
+    %tmp.24 = aputv %tmp.23 2 %tmp.22;
+    %tmp.25 = 465;
+    %tmp.26 = dup %tmp.24;
+    %tmp.27 = aputv %tmp.26 3 %tmp.25;
+    %tmp.28 = 480;
+    %tmp.29 = dup %tmp.27;
+    %tmp.30 = aputv %tmp.29 4 %tmp.28;
+    %tmp.31 = 495;
+    %tmp.32 = dup %tmp.30;
+    %tmp.33 = aputv %tmp.32 5 %tmp.31;
+    %tmp.34 = 510;
+    %tmp.35 = dup %tmp.33;
+    %tmp.36 = aputv %tmp.35 6 %tmp.34;
+    %tmp.37 = 525;
+    %tmp.38 = dup %tmp.36;
+    %tmp.39 = aputv %tmp.38 7 %tmp.37;
+    %tmp.40 = 540;
+    %tmp.41 = dup %tmp.39;
+    %tmp.42 = aputv %tmp.41 8 %tmp.40;
+    %tmp.43 = 555;
+    %tmp.44 = dup %tmp.42;
+    %tmp.45 = aputv %tmp.44 9 %tmp.43;
+    %tmp.46 = 570;
+    %tmp.47 = dup %tmp.45;
+    %tmp.48 = aputv %tmp.47 10 %tmp.46;
+    %tmp.49 = 585;
+    %tmp.50 = dup %tmp.48;
+    %tmp.51 = aputv %tmp.50 11 %tmp.49;
+    %tmp.52 = 675;
+    %tmp.53 = dup %tmp.51;
+    %tmp.54 = aputv %tmp.53 12 %tmp.52;
+    %tmp.55 = 695;
+    %tmp.56 = dup %tmp.54;
+    %tmp.57 = aputv %tmp.56 13 %tmp.55;
+    %tmp.58 = 715;
+    %tmp.59 = dup %tmp.57;
+    %tmp.60 = aputv %tmp.59 14 %tmp.58;
+    %tmp.61 = 735;
+    %tmp.62 = dup %tmp.60;
+    %tmp.63 = aputv %tmp.62 15 %tmp.61;
+    %tmp.64 = 755;
+    %tmp.65 = dup %tmp.63;
+    %tmp.66 = aputv %tmp.65 16 %tmp.64;
+    %tmp.67 = 795;
+    %tmp.68 = dup %tmp.66;
+    %tmp.69 = aputv %tmp.68 17 %tmp.67;
+    %tmp.70 = 815;
+    %tmp.71 = dup %tmp.69;
+    %tmp.72 = aputv %tmp.71 18 %tmp.70;
+    %tmp.73 = 835;
+    %tmp.74 = dup %tmp.72;
+    %tmp.75 = aputv %tmp.74 19 %tmp.73;
+    %tmp.76 = 855;
+    %tmp.77 = dup %tmp.75;
+    %tmp.78 = aputv %tmp.77 20 %tmp.76;
+    %tmp.79 = 875;
+    %tmp.80 = dup %tmp.78;
+    %tmp.81 = aputv %tmp.80 21 %tmp.79;
+    %tmp.82 = 960;
+    %tmp.83 = dup %tmp.81;
+    %tmp.84 = aputv %tmp.83 22 %tmp.82;
+    %tmp.85 = 980;
+    %tmp.86 = dup %tmp.84;
+    %tmp.87 = aputv %tmp.86 23 %tmp.85;
+    %tmp.88 = 1000;
+    %tmp.89 = dup %tmp.87;
+    %tmp.90 = aputv %tmp.89 24 %tmp.88;
+    %tmp.91 = 1020;
+    %tmp.92 = dup %tmp.90;
+    %tmp.93 = aputv %tmp.92 25 %tmp.91;
+    %tmp.94 = 1040;
+    %tmp.95 = dup %tmp.93;
+    %tmp.96 = aputv %tmp.95 26 %tmp.94;
+    %tmp.97 = 1060;
+    %tmp.98 = dup %tmp.96;
+    %tmp.99 = aputv %tmp.98 27 %tmp.97;
+    %tmp.100 = 1080;
+    %tmp.101 = dup %tmp.99;
+    %tmp.102 = aputv %tmp.101 28 %tmp.100;
+    %tmp.103 = 1100;
+    %tmp.104 = dup %tmp.102;
+    %tmp.105 = aputv %tmp.104 29 %tmp.103;
+    %tmp.106 = 1120;
+    %tmp.107 = dup %tmp.105;
+    %tmp.108 = aputv %tmp.107 30 %tmp.106;
+    %tmp.109 = dup %tmp.12;
+    %tmp.110 = aputv %tmp.109 %tmp.14 %tmp.108;
+    %tmp.111 = dup %tmp.1;
+    %tmp.112 = aputv %tmp.111 0 %tmp.110;
+    %tmp.113 = newd 3;
+    %tmp.115 = const :name;
+    symbol [ name %tmp.115 88 13 17 const ];
+    %tmp.116 = "Bus C1 (CP)";
+    %tmp.117 = dup %tmp.113;
+    %tmp.118 = aputv %tmp.117 %tmp.115 %tmp.116;
+    %tmp.120 = const :routeDesc;
+    symbol [ routeDesc %tmp.120 89 13 22 const ];
+    %tmp.121 = "From Center Point";
+    %tmp.122 = dup %tmp.118;
+    %tmp.123 = aputv %tmp.122 %tmp.120 %tmp.121;
+    %tmp.125 = const :times;
+    symbol [ times %tmp.125 90 13 18 const ];
+    %tmp.126 = newa 19;
+    %tmp.127 = 675;
+    %tmp.128 = dup %tmp.126;
+    %tmp.129 = aputv %tmp.128 0 %tmp.127;
+    %tmp.130 = 695;
+    %tmp.131 = dup %tmp.129;
+    %tmp.132 = aputv %tmp.131 1 %tmp.130;
+    %tmp.133 = 715;
+    %tmp.134 = dup %tmp.132;
+    %tmp.135 = aputv %tmp.134 2 %tmp.133;
+    %tmp.136 = 735;
+    %tmp.137 = dup %tmp.135;
+    %tmp.138 = aputv %tmp.137 3 %tmp.136;
+    %tmp.139 = 755;
+    %tmp.140 = dup %tmp.138;
+    %tmp.141 = aputv %tmp.140 4 %tmp.139;
+    %tmp.142 = 795;
+    %tmp.143 = dup %tmp.141;
+    %tmp.144 = aputv %tmp.143 5 %tmp.142;
+    %tmp.145 = 815;
+    %tmp.146 = dup %tmp.144;
+    %tmp.147 = aputv %tmp.146 6 %tmp.145;
+    %tmp.148 = 835;
+    %tmp.149 = dup %tmp.147;
+    %tmp.150 = aputv %tmp.149 7 %tmp.148;
+    %tmp.151 = 855;
+    %tmp.152 = dup %tmp.150;
+    %tmp.153 = aputv %tmp.152 8 %tmp.151;
+    %tmp.154 = 875;
+    %tmp.155 = dup %tmp.153;
+    %tmp.156 = aputv %tmp.155 9 %tmp.154;
+    %tmp.157 = 960;
+    %tmp.158 = dup %tmp.156;
+    %tmp.159 = aputv %tmp.158 10 %tmp.157;
+    %tmp.160 = 980;
+    %tmp.161 = dup %tmp.159;
+    %tmp.162 = aputv %tmp.161 11 %tmp.160;
+    %tmp.163 = 1000;
+    %tmp.164 = dup %tmp.162;
+    %tmp.165 = aputv %tmp.164 12 %tmp.163;
+    %tmp.166 = 1020;
+    %tmp.167 = dup %tmp.165;
+    %tmp.168 = aputv %tmp.167 13 %tmp.166;
+    %tmp.169 = 1040;
+    %tmp.170 = dup %tmp.168;
+    %tmp.171 = aputv %tmp.170 14 %tmp.169;
+    %tmp.172 = 1060;
+    %tmp.173 = dup %tmp.171;
+    %tmp.174 = aputv %tmp.173 15 %tmp.172;
+    %tmp.175 = 1080;
+    %tmp.176 = dup %tmp.174;
+    %tmp.177 = aputv %tmp.176 16 %tmp.175;
+    %tmp.178 = 1100;
+    %tmp.179 = dup %tmp.177;
+    %tmp.180 = aputv %tmp.179 17 %tmp.178;
+    %tmp.181 = 1120;
+    %tmp.182 = dup %tmp.180;
+    %tmp.183 = aputv %tmp.182 18 %tmp.181;
+    %tmp.184 = dup %tmp.123;
+    %tmp.185 = aputv %tmp.184 %tmp.125 %tmp.183;
+    %tmp.186 = dup %tmp.112;
+    %tmp.187 = aputv %tmp.186 1 %tmp.185;
+    %tmp.188 = newd 3;
+    %tmp.190 = const :name;
+    symbol [ name %tmp.190 93 13 17 const ];
+    %tmp.191 = "Bus C2 (K9/10)";
+    %tmp.192 = dup %tmp.188;
+    %tmp.193 = aputv %tmp.192 %tmp.190 %tmp.191;
+    %tmp.195 = const :routeDesc;
+    symbol [ routeDesc %tmp.195 94 13 22 const ];
+    %tmp.196 = "From Kolej 9/10";
+    %tmp.197 = dup %tmp.193;
+    %tmp.198 = aputv %tmp.197 %tmp.195 %tmp.196;
+    %tmp.200 = const :times;
+    symbol [ times %tmp.200 95 13 18 const ];
+    %tmp.201 = newa 28;
+    %tmp.202 = 430;
+    %tmp.203 = dup %tmp.201;
+    %tmp.204 = aputv %tmp.203 0 %tmp.202;
+    %tmp.205 = 445;
+    %tmp.206 = dup %tmp.204;
+    %tmp.207 = aputv %tmp.206 1 %tmp.205;
+    %tmp.208 = 460;
+    %tmp.209 = dup %tmp.207;
+    %tmp.210 = aputv %tmp.209 2 %tmp.208;
+    %tmp.211 = 475;
+    %tmp.212 = dup %tmp.210;
+    %tmp.213 = aputv %tmp.212 3 %tmp.211;
+    %tmp.214 = 490;
+    %tmp.215 = dup %tmp.213;
+    %tmp.216 = aputv %tmp.215 4 %tmp.214;
+    %tmp.217 = 505;
+    %tmp.218 = dup %tmp.216;
+    %tmp.219 = aputv %tmp.218 5 %tmp.217;
+    %tmp.220 = 520;
+    %tmp.221 = dup %tmp.219;
+    %tmp.222 = aputv %tmp.221 6 %tmp.220;
+    %tmp.223 = 535;
+    %tmp.224 = dup %tmp.222;
+    %tmp.225 = aputv %tmp.224 7 %tmp.223;
+    %tmp.226 = 550;
+    %tmp.227 = dup %tmp.225;
+    %tmp.228 = aputv %tmp.227 8 %tmp.226;
+    %tmp.229 = 565;
+    %tmp.230 = dup %tmp.228;
+    %tmp.231 = aputv %tmp.230 9 %tmp.229;
+    %tmp.232 = 580;
+    %tmp.233 = dup %tmp.231;
+    %tmp.234 = aputv %tmp.233 10 %tmp.232;
+    %tmp.235 = 595;
+    %tmp.236 = dup %tmp.234;
+    %tmp.237 = aputv %tmp.236 11 %tmp.235;
+    %tmp.238 = 685;
+    %tmp.239 = dup %tmp.237;
+    %tmp.240 = aputv %tmp.239 12 %tmp.238;
+    %tmp.241 = 705;
+    %tmp.242 = dup %tmp.240;
+    %tmp.243 = aputv %tmp.242 13 %tmp.241;
+    %tmp.244 = 725;
+    %tmp.245 = dup %tmp.243;
+    %tmp.246 = aputv %tmp.245 14 %tmp.244;
+    %tmp.247 = 745;
+    %tmp.248 = dup %tmp.246;
+    %tmp.249 = aputv %tmp.248 15 %tmp.247;
+    %tmp.250 = 765;
+    %tmp.251 = dup %tmp.249;
+    %tmp.252 = aputv %tmp.251 16 %tmp.250;
+    %tmp.253 = 805;
+    %tmp.254 = dup %tmp.252;
+    %tmp.255 = aputv %tmp.254 17 %tmp.253;
+    %tmp.256 = 825;
+    %tmp.257 = dup %tmp.255;
+    %tmp.258 = aputv %tmp.257 18 %tmp.256;
+    %tmp.259 = 845;
+    %tmp.260 = dup %tmp.258;
+    %tmp.261 = aputv %tmp.260 19 %tmp.259;
+    %tmp.262 = 865;
+    %tmp.263 = dup %tmp.261;
+    %tmp.264 = aputv %tmp.263 20 %tmp.262;
+    %tmp.265 = 885;
+    %tmp.266 = dup %tmp.264;
+    %tmp.267 = aputv %tmp.266 21 %tmp.265;
+    %tmp.268 = 990;
+    %tmp.269 = dup %tmp.267;
+    %tmp.270 = aputv %tmp.269 22 %tmp.268;
+    %tmp.271 = 1035;
+    %tmp.272 = dup %tmp.270;
+    %tmp.273 = aputv %tmp.272 23 %tmp.271;
+    %tmp.274 = 1200;
+    %tmp.275 = dup %tmp.273;
+    %tmp.276 = aputv %tmp.275 24 %tmp.274;
+    %tmp.277 = 1215;
+    %tmp.278 = dup %tmp.276;
+    %tmp.279 = aputv %tmp.278 25 %tmp.277;
+    %tmp.280 = 1320;
+    %tmp.281 = dup %tmp.279;
+    %tmp.282 = aputv %tmp.281 26 %tmp.280;
+    %tmp.283 = 1380;
+    %tmp.284 = dup %tmp.282;
+    %tmp.285 = aputv %tmp.284 27 %tmp.283;
+    %tmp.286 = dup %tmp.198;
+    %tmp.287 = aputv %tmp.286 %tmp.200 %tmp.285;
+    %tmp.288 = dup %tmp.187;
+    %tmp.289 = aputv %tmp.288 2 %tmp.287;
+    %tmp.290 = newd 3;
+    %tmp.292 = const :name;
+    symbol [ name %tmp.292 98 13 17 const ];
+    %tmp.293 = "Bus C2 (CP)";
+    %tmp.294 = dup %tmp.290;
+    %tmp.295 = aputv %tmp.294 %tmp.292 %tmp.293;
+    %tmp.297 = const :routeDesc;
+    symbol [ routeDesc %tmp.297 99 13 22 const ];
+    %tmp.298 = "From Center Point";
+    %tmp.299 = dup %tmp.295;
+    %tmp.300 = aputv %tmp.299 %tmp.297 %tmp.298;
+    %tmp.302 = const :times;
+    symbol [ times %tmp.302 100 13 18 const ];
+    %tmp.303 = newa 16;
+    %tmp.304 = 685;
+    %tmp.305 = dup %tmp.303;
+    %tmp.306 = aputv %tmp.305 0 %tmp.304;
+    %tmp.307 = 705;
+    %tmp.308 = dup %tmp.306;
+    %tmp.309 = aputv %tmp.308 1 %tmp.307;
+    %tmp.310 = 725;
+    %tmp.311 = dup %tmp.309;
+    %tmp.312 = aputv %tmp.311 2 %tmp.310;
+    %tmp.313 = 745;
+    %tmp.314 = dup %tmp.312;
+    %tmp.315 = aputv %tmp.314 3 %tmp.313;
+    %tmp.316 = 765;
+    %tmp.317 = dup %tmp.315;
+    %tmp.318 = aputv %tmp.317 4 %tmp.316;
+    %tmp.319 = 805;
+    %tmp.320 = dup %tmp.318;
+    %tmp.321 = aputv %tmp.320 5 %tmp.319;
+    %tmp.322 = 825;
+    %tmp.323 = dup %tmp.321;
+    %tmp.324 = aputv %tmp.323 6 %tmp.322;
+    %tmp.325 = 845;
+    %tmp.326 = dup %tmp.324;
+    %tmp.327 = aputv %tmp.326 7 %tmp.325;
+    %tmp.328 = 865;
+    %tmp.329 = dup %tmp.327;
+    %tmp.330 = aputv %tmp.329 8 %tmp.328;
+    %tmp.331 = 885;
+    %tmp.332 = dup %tmp.330;
+    %tmp.333 = aputv %tmp.332 9 %tmp.331;
+    %tmp.334 = 990;
+    %tmp.335 = dup %tmp.333;
+    %tmp.336 = aputv %tmp.335 10 %tmp.334;
+    %tmp.337 = 1035;
+    %tmp.338 = dup %tmp.336;
+    %tmp.339 = aputv %tmp.338 11 %tmp.337;
+    %tmp.340 = 1200;
+    %tmp.341 = dup %tmp.339;
+    %tmp.342 = aputv %tmp.341 12 %tmp.340;
+    %tmp.343 = 1215;
+    %tmp.344 = dup %tmp.342;
+    %tmp.345 = aputv %tmp.344 13 %tmp.343;
+    %tmp.346 = 1320;
+    %tmp.347 = dup %tmp.345;
+    %tmp.348 = aputv %tmp.347 14 %tmp.346;
+    %tmp.349 = 1380;
+    %tmp.350 = dup %tmp.348;
+    %tmp.351 = aputv %tmp.350 15 %tmp.349;
+    %tmp.352 = dup %tmp.300;
+    %tmp.353 = aputv %tmp.352 %tmp.302 %tmp.351;
+    %tmp.354 = dup %tmp.289;
+    %tmp.355 = aputv %tmp.354 3 %tmp.353;
+    %tmp.356 = newd 3;
+    %tmp.358 = const :name;
+    symbol [ name %tmp.358 103 13 17 const ];
+    %tmp.359 = "Bus C3 (K9/10)";
+    %tmp.360 = dup %tmp.356;
+    %tmp.361 = aputv %tmp.360 %tmp.358 %tmp.359;
+    %tmp.363 = const :routeDesc;
+    symbol [ routeDesc %tmp.363 104 13 22 const ];
+    %tmp.364 = "From Kolej 9/10";
+    %tmp.365 = dup %tmp.361;
+    %tmp.366 = aputv %tmp.365 %tmp.363 %tmp.364;
+    %tmp.368 = const :times;
+    symbol [ times %tmp.368 105 13 18 const ];
+    %tmp.369 = newa 31;
+    %tmp.370 = 440;
+    %tmp.371 = dup %tmp.369;
+    %tmp.372 = aputv %tmp.371 0 %tmp.370;
+    %tmp.373 = 455;
+    %tmp.374 = dup %tmp.372;
+    %tmp.375 = aputv %tmp.374 1 %tmp.373;
+    %tmp.376 = 470;
+    %tmp.377 = dup %tmp.375;
+    %tmp.378 = aputv %tmp.377 2 %tmp.376;
+    %tmp.379 = 485;
+    %tmp.380 = dup %tmp.378;
+    %tmp.381 = aputv %tmp.380 3 %tmp.379;
+    %tmp.382 = 500;
+    %tmp.383 = dup %tmp.381;
+    %tmp.384 = aputv %tmp.383 4 %tmp.382;
+    %tmp.385 = 515;
+    %tmp.386 = dup %tmp.384;
+    %tmp.387 = aputv %tmp.386 5 %tmp.385;
+    %tmp.388 = 530;
+    %tmp.389 = dup %tmp.387;
+    %tmp.390 = aputv %tmp.389 6 %tmp.388;
+    %tmp.391 = 545;
+    %tmp.392 = dup %tmp.390;
+    %tmp.393 = aputv %tmp.392 7 %tmp.391;
+    %tmp.394 = 560;
+    %tmp.395 = dup %tmp.393;
+    %tmp.396 = aputv %tmp.395 8 %tmp.394;
+    %tmp.397 = 575;
+    %tmp.398 = dup %tmp.396;
+    %tmp.399 = aputv %tmp.398 9 %tmp.397;
+    %tmp.400 = 590;
+    %tmp.401 = dup %tmp.399;
+    %tmp.402 = aputv %tmp.401 10 %tmp.400;
+    %tmp.403 = 605;
+    %tmp.404 = dup %tmp.402;
+    %tmp.405 = aputv %tmp.404 11 %tmp.403;
+    %tmp.406 = 700;
+    %tmp.407 = dup %tmp.405;
+    %tmp.408 = aputv %tmp.407 12 %tmp.406;
+    %tmp.409 = 720;
+    %tmp.410 = dup %tmp.408;
+    %tmp.411 = aputv %tmp.410 13 %tmp.409;
+    %tmp.412 = 740;
+    %tmp.413 = dup %tmp.411;
+    %tmp.414 = aputv %tmp.413 14 %tmp.412;
+    %tmp.415 = 760;
+    %tmp.416 = dup %tmp.414;
+    %tmp.417 = aputv %tmp.416 15 %tmp.415;
+    %tmp.418 = 780;
+    %tmp.419 = dup %tmp.417;
+    %tmp.420 = aputv %tmp.419 16 %tmp.418;
+    %tmp.421 = 820;
+    %tmp.422 = dup %tmp.420;
+    %tmp.423 = aputv %tmp.422 17 %tmp.421;
+    %tmp.424 = 840;
+    %tmp.425 = dup %tmp.423;
+    %tmp.426 = aputv %tmp.425 18 %tmp.424;
+    %tmp.427 = 860;
+    %tmp.428 = dup %tmp.426;
+    %tmp.429 = aputv %tmp.428 19 %tmp.427;
+    %tmp.430 = 880;
+    %tmp.431 = dup %tmp.429;
+    %tmp.432 = aputv %tmp.431 20 %tmp.430;
+    %tmp.433 = 900;
+    %tmp.434 = dup %tmp.432;
+    %tmp.435 = aputv %tmp.434 21 %tmp.433;
+    %tmp.436 = 975;
+    %tmp.437 = dup %tmp.435;
+    %tmp.438 = aputv %tmp.437 22 %tmp.436;
+    %tmp.439 = 995;
+    %tmp.440 = dup %tmp.438;
+    %tmp.441 = aputv %tmp.440 23 %tmp.439;
+    %tmp.442 = 1025;
+    %tmp.443 = dup %tmp.441;
+    %tmp.444 = aputv %tmp.443 24 %tmp.442;
+    %tmp.445 = 1045;
+    %tmp.446 = dup %tmp.444;
+    %tmp.447 = aputv %tmp.446 25 %tmp.445;
+    %tmp.448 = 1065;
+    %tmp.449 = dup %tmp.447;
+    %tmp.450 = aputv %tmp.449 26 %tmp.448;
+    %tmp.451 = 1085;
+    %tmp.452 = dup %tmp.450;
+    %tmp.453 = aputv %tmp.452 27 %tmp.451;
+    %tmp.454 = 1105;
+    %tmp.455 = dup %tmp.453;
+    %tmp.456 = aputv %tmp.455 28 %tmp.454;
+    %tmp.457 = 1125;
+    %tmp.458 = dup %tmp.456;
+    %tmp.459 = aputv %tmp.458 29 %tmp.457;
+    %tmp.460 = 1140;
+    %tmp.461 = dup %tmp.459;
+    %tmp.462 = aputv %tmp.461 30 %tmp.460;
+    %tmp.463 = dup %tmp.366;
+    %tmp.464 = aputv %tmp.463 %tmp.368 %tmp.462;
+    %tmp.465 = dup %tmp.355;
+    %tmp.466 = aputv %tmp.465 4 %tmp.464;
+    %tmp.467 = newd 3;
+    %tmp.469 = const :name;
+    symbol [ name %tmp.469 108 13 17 const ];
+    %tmp.470 = "Bus C3 (CP)";
+    %tmp.471 = dup %tmp.467;
+    %tmp.472 = aputv %tmp.471 %tmp.469 %tmp.470;
+    %tmp.474 = const :routeDesc;
+    symbol [ routeDesc %tmp.474 109 13 22 const ];
+    %tmp.475 = "From Center Point";
+    %tmp.476 = dup %tmp.472;
+    %tmp.477 = aputv %tmp.476 %tmp.474 %tmp.475;
+    %tmp.479 = const :times;
+    symbol [ times %tmp.479 110 13 18 const ];
+    %tmp.480 = newa 19;
+    %tmp.481 = 700;
+    %tmp.482 = dup %tmp.480;
+    %tmp.483 = aputv %tmp.482 0 %tmp.481;
+    %tmp.484 = 720;
+    %tmp.485 = dup %tmp.483;
+    %tmp.486 = aputv %tmp.485 1 %tmp.484;
+    %tmp.487 = 740;
+    %tmp.488 = dup %tmp.486;
+    %tmp.489 = aputv %tmp.488 2 %tmp.487;
+    %tmp.490 = 760;
+    %tmp.491 = dup %tmp.489;
+    %tmp.492 = aputv %tmp.491 3 %tmp.490;
+    %tmp.493 = 780;
+    %tmp.494 = dup %tmp.492;
+    %tmp.495 = aputv %tmp.494 4 %tmp.493;
+    %tmp.496 = 820;
+    %tmp.497 = dup %tmp.495;
+    %tmp.498 = aputv %tmp.497 5 %tmp.496;
+    %tmp.499 = 840;
+    %tmp.500 = dup %tmp.498;
+    %tmp.501 = aputv %tmp.500 6 %tmp.499;
+    %tmp.502 = 860;
+    %tmp.503 = dup %tmp.501;
+    %tmp.504 = aputv %tmp.503 7 %tmp.502;
+    %tmp.505 = 880;
+    %tmp.506 = dup %tmp.504;
+    %tmp.507 = aputv %tmp.506 8 %tmp.505;
+    %tmp.508 = 900;
+    %tmp.509 = dup %tmp.507;
+    %tmp.510 = aputv %tmp.509 9 %tmp.508;
+    %tmp.511 = 975;
+    %tmp.512 = dup %tmp.510;
+    %tmp.513 = aputv %tmp.512 10 %tmp.511;
+    %tmp.514 = 995;
+    %tmp.515 = dup %tmp.513;
+    %tmp.516 = aputv %tmp.515 11 %tmp.514;
+    %tmp.517 = 1025;
+    %tmp.518 = dup %tmp.516;
+    %tmp.519 = aputv %tmp.518 12 %tmp.517;
+    %tmp.520 = 1045;
+    %tmp.521 = dup %tmp.519;
+    %tmp.522 = aputv %tmp.521 13 %tmp.520;
+    %tmp.523 = 1065;
+    %tmp.524 = dup %tmp.522;
+    %tmp.525 = aputv %tmp.524 14 %tmp.523;
+    %tmp.526 = 1085;
+    %tmp.527 = dup %tmp.525;
+    %tmp.528 = aputv %tmp.527 15 %tmp.526;
+    %tmp.529 = 1105;
+    %tmp.530 = dup %tmp.528;
+    %tmp.531 = aputv %tmp.530 16 %tmp.529;
+    %tmp.532 = 1125;
+    %tmp.533 = dup %tmp.531;
+    %tmp.534 = aputv %tmp.533 17 %tmp.532;
+    %tmp.535 = 1140;
+    %tmp.536 = dup %tmp.534;
+    %tmp.537 = aputv %tmp.536 18 %tmp.535;
+    %tmp.538 = dup %tmp.477;
+    %tmp.539 = aputv %tmp.538 %tmp.479 %tmp.537;
+    %tmp.540 = dup %tmp.466;
+    %tmp.541 = aputv %tmp.540 5 %tmp.539;
+    %tmp.542 = newd 3;
+    %tmp.544 = const :name;
+    symbol [ name %tmp.544 115 13 17 const ];
+    %tmp.545 = "Bus E1 (KDOJ)";
+    %tmp.546 = dup %tmp.542;
+    %tmp.547 = aputv %tmp.546 %tmp.544 %tmp.545;
+    %tmp.549 = const :routeDesc;
+    symbol [ routeDesc %tmp.549 116 13 22 const ];
+    %tmp.550 = "From KDOJ";
+    %tmp.551 = dup %tmp.547;
+    %tmp.552 = aputv %tmp.551 %tmp.549 %tmp.550;
+    %tmp.554 = const :times;
+    symbol [ times %tmp.554 117 13 18 const ];
+    %tmp.555 = newa 20;
+    %tmp.556 = 420;
+    %tmp.557 = dup %tmp.555;
+    %tmp.558 = aputv %tmp.557 0 %tmp.556;
+    %tmp.559 = 450;
+    %tmp.560 = dup %tmp.558;
+    %tmp.561 = aputv %tmp.560 1 %tmp.559;
+    %tmp.562 = 480;
+    %tmp.563 = dup %tmp.561;
+    %tmp.564 = aputv %tmp.563 2 %tmp.562;
+    %tmp.565 = 510;
+    %tmp.566 = dup %tmp.564;
+    %tmp.567 = aputv %tmp.566 3 %tmp.565;
+    %tmp.568 = 540;
+    %tmp.569 = dup %tmp.567;
+    %tmp.570 = aputv %tmp.569 4 %tmp.568;
+    %tmp.571 = 570;
+    %tmp.572 = dup %tmp.570;
+    %tmp.573 = aputv %tmp.572 5 %tmp.571;
+    %tmp.574 = 660;
+    %tmp.575 = dup %tmp.573;
+    %tmp.576 = aputv %tmp.575 6 %tmp.574;
+    %tmp.577 = 690;
+    %tmp.578 = dup %tmp.576;
+    %tmp.579 = aputv %tmp.578 7 %tmp.577;
+    %tmp.580 = 720;
+    %tmp.581 = dup %tmp.579;
+    %tmp.582 = aputv %tmp.581 8 %tmp.580;
+    %tmp.583 = 750;
+    %tmp.584 = dup %tmp.582;
+    %tmp.585 = aputv %tmp.584 9 %tmp.583;
+    %tmp.586 = 780;
+    %tmp.587 = dup %tmp.585;
+    %tmp.588 = aputv %tmp.587 10 %tmp.586;
+    %tmp.589 = 810;
+    %tmp.590 = dup %tmp.588;
+    %tmp.591 = aputv %tmp.590 11 %tmp.589;
+    %tmp.592 = 840;
+    %tmp.593 = dup %tmp.591;
+    %tmp.594 = aputv %tmp.593 12 %tmp.592;
+    %tmp.595 = 870;
+    %tmp.596 = dup %tmp.594;
+    %tmp.597 = aputv %tmp.596 13 %tmp.595;
+    %tmp.598 = 900;
+    %tmp.599 = dup %tmp.597;
+    %tmp.600 = aputv %tmp.599 14 %tmp.598;
+    %tmp.601 = 960;
+    %tmp.602 = dup %tmp.600;
+    %tmp.603 = aputv %tmp.602 15 %tmp.601;
+    %tmp.604 = 990;
+    %tmp.605 = dup %tmp.603;
+    %tmp.606 = aputv %tmp.605 16 %tmp.604;
+    %tmp.607 = 1020;
+    %tmp.608 = dup %tmp.606;
+    %tmp.609 = aputv %tmp.608 17 %tmp.607;
+    %tmp.610 = 1050;
+    %tmp.611 = dup %tmp.609;
+    %tmp.612 = aputv %tmp.611 18 %tmp.610;
+    %tmp.613 = 1080;
+    %tmp.614 = dup %tmp.612;
+    %tmp.615 = aputv %tmp.614 19 %tmp.613;
+    %tmp.616 = dup %tmp.552;
+    %tmp.617 = aputv %tmp.616 %tmp.554 %tmp.615;
+    %tmp.618 = dup %tmp.541;
+    %tmp.619 = aputv %tmp.618 6 %tmp.617;
+    %tmp.620 = newd 3;
+    %tmp.622 = const :name;
+    symbol [ name %tmp.622 120 13 17 const ];
+    %tmp.623 = "Bus E1 (Cluster)";
+    %tmp.624 = dup %tmp.620;
+    %tmp.625 = aputv %tmp.624 %tmp.622 %tmp.623;
+    %tmp.627 = const :routeDesc;
+    symbol [ routeDesc %tmp.627 121 13 22 const ];
+    %tmp.628 = "From Cluster (T02)";
+    %tmp.629 = dup %tmp.625;
+    %tmp.630 = aputv %tmp.629 %tmp.627 %tmp.628;
+    %tmp.632 = const :times;
+    symbol [ times %tmp.632 122 13 18 const ];
+    %tmp.633 = newa 14;
+    %tmp.634 = 660;
+    %tmp.635 = dup %tmp.633;
+    %tmp.636 = aputv %tmp.635 0 %tmp.634;
+    %tmp.637 = 690;
+    %tmp.638 = dup %tmp.636;
+    %tmp.639 = aputv %tmp.638 1 %tmp.637;
+    %tmp.640 = 720;
+    %tmp.641 = dup %tmp.639;
+    %tmp.642 = aputv %tmp.641 2 %tmp.640;
+    %tmp.643 = 750;
+    %tmp.644 = dup %tmp.642;
+    %tmp.645 = aputv %tmp.644 3 %tmp.643;
+    %tmp.646 = 780;
+    %tmp.647 = dup %tmp.645;
+    %tmp.648 = aputv %tmp.647 4 %tmp.646;
+    %tmp.649 = 810;
+    %tmp.650 = dup %tmp.648;
+    %tmp.651 = aputv %tmp.650 5 %tmp.649;
+    %tmp.652 = 840;
+    %tmp.653 = dup %tmp.651;
+    %tmp.654 = aputv %tmp.653 6 %tmp.652;
+    %tmp.655 = 870;
+    %tmp.656 = dup %tmp.654;
+    %tmp.657 = aputv %tmp.656 7 %tmp.655;
+    %tmp.658 = 900;
+    %tmp.659 = dup %tmp.657;
+    %tmp.660 = aputv %tmp.659 8 %tmp.658;
+    %tmp.661 = 960;
+    %tmp.662 = dup %tmp.660;
+    %tmp.663 = aputv %tmp.662 9 %tmp.661;
+    %tmp.664 = 990;
+    %tmp.665 = dup %tmp.663;
+    %tmp.666 = aputv %tmp.665 10 %tmp.664;
+    %tmp.667 = 1020;
+    %tmp.668 = dup %tmp.666;
+    %tmp.669 = aputv %tmp.668 11 %tmp.667;
+    %tmp.670 = 1050;
+    %tmp.671 = dup %tmp.669;
+    %tmp.672 = aputv %tmp.671 12 %tmp.670;
+    %tmp.673 = 1080;
+    %tmp.674 = dup %tmp.672;
+    %tmp.675 = aputv %tmp.674 13 %tmp.673;
+    %tmp.676 = dup %tmp.630;
+    %tmp.677 = aputv %tmp.676 %tmp.632 %tmp.675;
+    %tmp.678 = dup %tmp.619;
+    %tmp.679 = aputv %tmp.678 7 %tmp.677;
+    %tmp.680 = newd 3;
+    %tmp.682 = const :name;
+    symbol [ name %tmp.682 125 13 17 const ];
+    %tmp.683 = "Bus E2 (KDOJ)";
+    %tmp.684 = dup %tmp.680;
+    %tmp.685 = aputv %tmp.684 %tmp.682 %tmp.683;
+    %tmp.687 = const :routeDesc;
+    symbol [ routeDesc %tmp.687 126 13 22 const ];
+    %tmp.688 = "From KDOJ";
+    %tmp.689 = dup %tmp.685;
+    %tmp.690 = aputv %tmp.689 %tmp.687 %tmp.688;
+    %tmp.692 = const :times;
+    symbol [ times %tmp.692 127 13 18 const ];
+    %tmp.693 = newa 20;
+    %tmp.694 = 430;
+    %tmp.695 = dup %tmp.693;
+    %tmp.696 = aputv %tmp.695 0 %tmp.694;
+    %tmp.697 = 460;
+    %tmp.698 = dup %tmp.696;
+    %tmp.699 = aputv %tmp.698 1 %tmp.697;
+    %tmp.700 = 490;
+    %tmp.701 = dup %tmp.699;
+    %tmp.702 = aputv %tmp.701 2 %tmp.700;
+    %tmp.703 = 520;
+    %tmp.704 = dup %tmp.702;
+    %tmp.705 = aputv %tmp.704 3 %tmp.703;
+    %tmp.706 = 550;
+    %tmp.707 = dup %tmp.705;
+    %tmp.708 = aputv %tmp.707 4 %tmp.706;
+    %tmp.709 = 580;
+    %tmp.710 = dup %tmp.708;
+    %tmp.711 = aputv %tmp.710 5 %tmp.709;
+    %tmp.712 = 675;
+    %tmp.713 = dup %tmp.711;
+    %tmp.714 = aputv %tmp.713 6 %tmp.712;
+    %tmp.715 = 705;
+    %tmp.716 = dup %tmp.714;
+    %tmp.717 = aputv %tmp.716 7 %tmp.715;
+    %tmp.718 = 735;
+    %tmp.719 = dup %tmp.717;
+    %tmp.720 = aputv %tmp.719 8 %tmp.718;
+    %tmp.721 = 765;
+    %tmp.722 = dup %tmp.720;
+    %tmp.723 = aputv %tmp.722 9 %tmp.721;
+    %tmp.724 = 795;
+    %tmp.725 = dup %tmp.723;
+    %tmp.726 = aputv %tmp.725 10 %tmp.724;
+    %tmp.727 = 825;
+    %tmp.728 = dup %tmp.726;
+    %tmp.729 = aputv %tmp.728 11 %tmp.727;
+    %tmp.730 = 855;
+    %tmp.731 = dup %tmp.729;
+    %tmp.732 = aputv %tmp.731 12 %tmp.730;
+    %tmp.733 = 885;
+    %tmp.734 = dup %tmp.732;
+    %tmp.735 = aputv %tmp.734 13 %tmp.733;
+    %tmp.736 = 915;
+    %tmp.737 = dup %tmp.735;
+    %tmp.738 = aputv %tmp.737 14 %tmp.736;
+    %tmp.739 = 975;
+    %tmp.740 = dup %tmp.738;
+    %tmp.741 = aputv %tmp.740 15 %tmp.739;
+    %tmp.742 = 1005;
+    %tmp.743 = dup %tmp.741;
+    %tmp.744 = aputv %tmp.743 16 %tmp.742;
+    %tmp.745 = 1035;
+    %tmp.746 = dup %tmp.744;
+    %tmp.747 = aputv %tmp.746 17 %tmp.745;
+    %tmp.748 = 1065;
+    %tmp.749 = dup %tmp.747;
+    %tmp.750 = aputv %tmp.749 18 %tmp.748;
+    %tmp.751 = 1095;
+    %tmp.752 = dup %tmp.750;
+    %tmp.753 = aputv %tmp.752 19 %tmp.751;
+    %tmp.754 = dup %tmp.690;
+    %tmp.755 = aputv %tmp.754 %tmp.692 %tmp.753;
+    %tmp.756 = dup %tmp.679;
+    %tmp.757 = aputv %tmp.756 8 %tmp.755;
+    %tmp.758 = newd 3;
+    %tmp.760 = const :name;
+    symbol [ name %tmp.760 130 13 17 const ];
+    %tmp.761 = "Bus E2 (Cluster)";
+    %tmp.762 = dup %tmp.758;
+    %tmp.763 = aputv %tmp.762 %tmp.760 %tmp.761;
+    %tmp.765 = const :routeDesc;
+    symbol [ routeDesc %tmp.765 131 13 22 const ];
+    %tmp.766 = "From Cluster (T02)";
+    %tmp.767 = dup %tmp.763;
+    %tmp.768 = aputv %tmp.767 %tmp.765 %tmp.766;
+    %tmp.770 = const :times;
+    symbol [ times %tmp.770 132 13 18 const ];
+    %tmp.771 = newa 14;
+    %tmp.772 = 675;
+    %tmp.773 = dup %tmp.771;
+    %tmp.774 = aputv %tmp.773 0 %tmp.772;
+    %tmp.775 = 705;
+    %tmp.776 = dup %tmp.774;
+    %tmp.777 = aputv %tmp.776 1 %tmp.775;
+    %tmp.778 = 735;
+    %tmp.779 = dup %tmp.777;
+    %tmp.780 = aputv %tmp.779 2 %tmp.778;
+    %tmp.781 = 765;
+    %tmp.782 = dup %tmp.780;
+    %tmp.783 = aputv %tmp.782 3 %tmp.781;
+    %tmp.784 = 795;
+    %tmp.785 = dup %tmp.783;
+    %tmp.786 = aputv %tmp.785 4 %tmp.784;
+    %tmp.787 = 825;
+    %tmp.788 = dup %tmp.786;
+    %tmp.789 = aputv %tmp.788 5 %tmp.787;
+    %tmp.790 = 855;
+    %tmp.791 = dup %tmp.789;
+    %tmp.792 = aputv %tmp.791 6 %tmp.790;
+    %tmp.793 = 885;
+    %tmp.794 = dup %tmp.792;
+    %tmp.795 = aputv %tmp.794 7 %tmp.793;
+    %tmp.796 = 915;
+    %tmp.797 = dup %tmp.795;
+    %tmp.798 = aputv %tmp.797 8 %tmp.796;
+    %tmp.799 = 975;
+    %tmp.800 = dup %tmp.798;
+    %tmp.801 = aputv %tmp.800 9 %tmp.799;
+    %tmp.802 = 1005;
+    %tmp.803 = dup %tmp.801;
+    %tmp.804 = aputv %tmp.803 10 %tmp.802;
+    %tmp.805 = 1035;
+    %tmp.806 = dup %tmp.804;
+    %tmp.807 = aputv %tmp.806 11 %tmp.805;
+    %tmp.808 = 1065;
+    %tmp.809 = dup %tmp.807;
+    %tmp.810 = aputv %tmp.809 12 %tmp.808;
+    %tmp.811 = 1095;
+    %tmp.812 = dup %tmp.810;
+    %tmp.813 = aputv %tmp.812 13 %tmp.811;
+    %tmp.814 = dup %tmp.768;
+    %tmp.815 = aputv %tmp.814 %tmp.770 %tmp.813;
+    %tmp.816 = dup %tmp.757;
+    %tmp.817 = aputv %tmp.816 9 %tmp.815;
+    %tmp.818 = newd 3;
+    %tmp.820 = const :name;
+    symbol [ name %tmp.820 135 13 17 const ];
+    %tmp.821 = "Bus E3 (KDOJ)";
+    %tmp.822 = dup %tmp.818;
+    %tmp.823 = aputv %tmp.822 %tmp.820 %tmp.821;
+    %tmp.825 = const :routeDesc;
+    symbol [ routeDesc %tmp.825 136 13 22 const ];
+    %tmp.826 = "From KDOJ";
+    %tmp.827 = dup %tmp.823;
+    %tmp.828 = aputv %tmp.827 %tmp.825 %tmp.826;
+    %tmp.830 = const :times;
+    symbol [ times %tmp.830 137 13 18 const ];
+    %tmp.831 = newa 20;
+    %tmp.832 = 440;
+    %tmp.833 = dup %tmp.831;
+    %tmp.834 = aputv %tmp.833 0 %tmp.832;
+    %tmp.835 = 470;
+    %tmp.836 = dup %tmp.834;
+    %tmp.837 = aputv %tmp.836 1 %tmp.835;
+    %tmp.838 = 500;
+    %tmp.839 = dup %tmp.837;
+    %tmp.840 = aputv %tmp.839 2 %tmp.838;
+    %tmp.841 = 530;
+    %tmp.842 = dup %tmp.840;
+    %tmp.843 = aputv %tmp.842 3 %tmp.841;
+    %tmp.844 = 560;
+    %tmp.845 = dup %tmp.843;
+    %tmp.846 = aputv %tmp.845 4 %tmp.844;
+    %tmp.847 = 590;
+    %tmp.848 = dup %tmp.846;
+    %tmp.849 = aputv %tmp.848 5 %tmp.847;
+    %tmp.850 = 690;
+    %tmp.851 = dup %tmp.849;
+    %tmp.852 = aputv %tmp.851 6 %tmp.850;
+    %tmp.853 = 720;
+    %tmp.854 = dup %tmp.852;
+    %tmp.855 = aputv %tmp.854 7 %tmp.853;
+    %tmp.856 = 750;
+    %tmp.857 = dup %tmp.855;
+    %tmp.858 = aputv %tmp.857 8 %tmp.856;
+    %tmp.859 = 780;
+    %tmp.860 = dup %tmp.858;
+    %tmp.861 = aputv %tmp.860 9 %tmp.859;
+    %tmp.862 = 810;
+    %tmp.863 = dup %tmp.861;
+    %tmp.864 = aputv %tmp.863 10 %tmp.862;
+    %tmp.865 = 840;
+    %tmp.866 = dup %tmp.864;
+    %tmp.867 = aputv %tmp.866 11 %tmp.865;
+    %tmp.868 = 870;
+    %tmp.869 = dup %tmp.867;
+    %tmp.870 = aputv %tmp.869 12 %tmp.868;
+    %tmp.871 = 900;
+    %tmp.872 = dup %tmp.870;
+    %tmp.873 = aputv %tmp.872 13 %tmp.871;
+    %tmp.874 = 930;
+    %tmp.875 = dup %tmp.873;
+    %tmp.876 = aputv %tmp.875 14 %tmp.874;
+    %tmp.877 = 990;
+    %tmp.878 = dup %tmp.876;
+    %tmp.879 = aputv %tmp.878 15 %tmp.877;
+    %tmp.880 = 1020;
+    %tmp.881 = dup %tmp.879;
+    %tmp.882 = aputv %tmp.881 16 %tmp.880;
+    %tmp.883 = 1050;
+    %tmp.884 = dup %tmp.882;
+    %tmp.885 = aputv %tmp.884 17 %tmp.883;
+    %tmp.886 = 1080;
+    %tmp.887 = dup %tmp.885;
+    %tmp.888 = aputv %tmp.887 18 %tmp.886;
+    %tmp.889 = 1110;
+    %tmp.890 = dup %tmp.888;
+    %tmp.891 = aputv %tmp.890 19 %tmp.889;
+    %tmp.892 = dup %tmp.828;
+    %tmp.893 = aputv %tmp.892 %tmp.830 %tmp.891;
+    %tmp.894 = dup %tmp.817;
+    %tmp.895 = aputv %tmp.894 10 %tmp.893;
+    %tmp.896 = newd 3;
+    %tmp.898 = const :name;
+    symbol [ name %tmp.898 140 13 17 const ];
+    %tmp.899 = "Bus E3 (Cluster)";
+    %tmp.900 = dup %tmp.896;
+    %tmp.901 = aputv %tmp.900 %tmp.898 %tmp.899;
+    %tmp.903 = const :routeDesc;
+    symbol [ routeDesc %tmp.903 141 13 22 const ];
+    %tmp.904 = "From Cluster (T02)";
+    %tmp.905 = dup %tmp.901;
+    %tmp.906 = aputv %tmp.905 %tmp.903 %tmp.904;
+    %tmp.908 = const :times;
+    symbol [ times %tmp.908 142 13 18 const ];
+    %tmp.909 = newa 14;
+    %tmp.910 = 690;
+    %tmp.911 = dup %tmp.909;
+    %tmp.912 = aputv %tmp.911 0 %tmp.910;
+    %tmp.913 = 720;
+    %tmp.914 = dup %tmp.912;
+    %tmp.915 = aputv %tmp.914 1 %tmp.913;
+    %tmp.916 = 750;
+    %tmp.917 = dup %tmp.915;
+    %tmp.918 = aputv %tmp.917 2 %tmp.916;
+    %tmp.919 = 780;
+    %tmp.920 = dup %tmp.918;
+    %tmp.921 = aputv %tmp.920 3 %tmp.919;
+    %tmp.922 = 810;
+    %tmp.923 = dup %tmp.921;
+    %tmp.924 = aputv %tmp.923 4 %tmp.922;
+    %tmp.925 = 840;
+    %tmp.926 = dup %tmp.924;
+    %tmp.927 = aputv %tmp.926 5 %tmp.925;
+    %tmp.928 = 870;
+    %tmp.929 = dup %tmp.927;
+    %tmp.930 = aputv %tmp.929 6 %tmp.928;
+    %tmp.931 = 900;
+    %tmp.932 = dup %tmp.930;
+    %tmp.933 = aputv %tmp.932 7 %tmp.931;
+    %tmp.934 = 930;
+    %tmp.935 = dup %tmp.933;
+    %tmp.936 = aputv %tmp.935 8 %tmp.934;
+    %tmp.937 = 990;
+    %tmp.938 = dup %tmp.936;
+    %tmp.939 = aputv %tmp.938 9 %tmp.937;
+    %tmp.940 = 1020;
+    %tmp.941 = dup %tmp.939;
+    %tmp.942 = aputv %tmp.941 10 %tmp.940;
+    %tmp.943 = 1050;
+    %tmp.944 = dup %tmp.942;
+    %tmp.945 = aputv %tmp.944 11 %tmp.943;
+    %tmp.946 = 1080;
+    %tmp.947 = dup %tmp.945;
+    %tmp.948 = aputv %tmp.947 12 %tmp.946;
+    %tmp.949 = 1110;
+    %tmp.950 = dup %tmp.948;
+    %tmp.951 = aputv %tmp.950 13 %tmp.949;
+    %tmp.952 = dup %tmp.906;
+    %tmp.953 = aputv %tmp.952 %tmp.908 %tmp.951;
+    %tmp.954 = dup %tmp.895;
+    %tmp.955 = aputv %tmp.954 11 %tmp.953;
+    %tmp.956 = newd 3;
+    %tmp.958 = const :name;
+    symbol [ name %tmp.958 145 13 17 const ];
+    %tmp.959 = "Bus E4 (KDOJ)";
+    %tmp.960 = dup %tmp.956;
+    %tmp.961 = aputv %tmp.960 %tmp.958 %tmp.959;
+    %tmp.963 = const :routeDesc;
+    symbol [ routeDesc %tmp.963 146 13 22 const ];
+    %tmp.964 = "From KDOJ";
+    %tmp.965 = dup %tmp.961;
+    %tmp.966 = aputv %tmp.965 %tmp.963 %tmp.964;
+    %tmp.968 = const :times;
+    symbol [ times %tmp.968 147 13 18 const ];
+    %tmp.969 = newa 20;
+    %tmp.970 = 450;
+    %tmp.971 = dup %tmp.969;
+    %tmp.972 = aputv %tmp.971 0 %tmp.970;
+    %tmp.973 = 480;
+    %tmp.974 = dup %tmp.972;
+    %tmp.975 = aputv %tmp.974 1 %tmp.973;
+    %tmp.976 = 510;
+    %tmp.977 = dup %tmp.975;
+    %tmp.978 = aputv %tmp.977 2 %tmp.976;
+    %tmp.979 = 540;
+    %tmp.980 = dup %tmp.978;
+    %tmp.981 = aputv %tmp.980 3 %tmp.979;
+    %tmp.982 = 570;
+    %tmp.983 = dup %tmp.981;
+    %tmp.984 = aputv %tmp.983 4 %tmp.982;
+    %tmp.985 = 600;
+    %tmp.986 = dup %tmp.984;
+    %tmp.987 = aputv %tmp.986 5 %tmp.985;
+    %tmp.988 = 705;
+    %tmp.989 = dup %tmp.987;
+    %tmp.990 = aputv %tmp.989 6 %tmp.988;
+    %tmp.991 = 735;
+    %tmp.992 = dup %tmp.990;
+    %tmp.993 = aputv %tmp.992 7 %tmp.991;
+    %tmp.994 = 765;
+    %tmp.995 = dup %tmp.993;
+    %tmp.996 = aputv %tmp.995 8 %tmp.994;
+    %tmp.997 = 795;
+    %tmp.998 = dup %tmp.996;
+    %tmp.999 = aputv %tmp.998 9 %tmp.997;
+    %tmp.1000 = 825;
+    %tmp.1001 = dup %tmp.999;
+    %tmp.1002 = aputv %tmp.1001 10 %tmp.1000;
+    %tmp.1003 = 855;
+    %tmp.1004 = dup %tmp.1002;
+    %tmp.1005 = aputv %tmp.1004 11 %tmp.1003;
+    %tmp.1006 = 885;
+    %tmp.1007 = dup %tmp.1005;
+    %tmp.1008 = aputv %tmp.1007 12 %tmp.1006;
+    %tmp.1009 = 915;
+    %tmp.1010 = dup %tmp.1008;
+    %tmp.1011 = aputv %tmp.1010 13 %tmp.1009;
+    %tmp.1012 = 945;
+    %tmp.1013 = dup %tmp.1011;
+    %tmp.1014 = aputv %tmp.1013 14 %tmp.1012;
+    %tmp.1015 = 1005;
+    %tmp.1016 = dup %tmp.1014;
+    %tmp.1017 = aputv %tmp.1016 15 %tmp.1015;
+    %tmp.1018 = 1035;
+    %tmp.1019 = dup %tmp.1017;
+    %tmp.1020 = aputv %tmp.1019 16 %tmp.1018;
+    %tmp.1021 = 1065;
+    %tmp.1022 = dup %tmp.1020;
+    %tmp.1023 = aputv %tmp.1022 17 %tmp.1021;
+    %tmp.1024 = 1095;
+    %tmp.1025 = dup %tmp.1023;
+    %tmp.1026 = aputv %tmp.1025 18 %tmp.1024;
+    %tmp.1027 = 1125;
+    %tmp.1028 = dup %tmp.1026;
+    %tmp.1029 = aputv %tmp.1028 19 %tmp.1027;
+    %tmp.1030 = dup %tmp.966;
+    %tmp.1031 = aputv %tmp.1030 %tmp.968 %tmp.1029;
+    %tmp.1032 = dup %tmp.955;
+    %tmp.1033 = aputv %tmp.1032 12 %tmp.1031;
+    %tmp.1034 = newd 3;
+    %tmp.1036 = const :name;
+    symbol [ name %tmp.1036 150 13 17 const ];
+    %tmp.1037 = "Bus E4 (Cluster)";
+    %tmp.1038 = dup %tmp.1034;
+    %tmp.1039 = aputv %tmp.1038 %tmp.1036 %tmp.1037;
+    %tmp.1041 = const :routeDesc;
+    symbol [ routeDesc %tmp.1041 151 13 22 const ];
+    %tmp.1042 = "From Cluster (T02)";
+    %tmp.1043 = dup %tmp.1039;
+    %tmp.1044 = aputv %tmp.1043 %tmp.1041 %tmp.1042;
+    %tmp.1046 = const :times;
+    symbol [ times %tmp.1046 152 13 18 const ];
+    %tmp.1047 = newa 14;
+    %tmp.1048 = 705;
+    %tmp.1049 = dup %tmp.1047;
+    %tmp.1050 = aputv %tmp.1049 0 %tmp.1048;
+    %tmp.1051 = 735;
+    %tmp.1052 = dup %tmp.1050;
+    %tmp.1053 = aputv %tmp.1052 1 %tmp.1051;
+    %tmp.1054 = 765;
+    %tmp.1055 = dup %tmp.1053;
+    %tmp.1056 = aputv %tmp.1055 2 %tmp.1054;
+    %tmp.1057 = 795;
+    %tmp.1058 = dup %tmp.1056;
+    %tmp.1059 = aputv %tmp.1058 3 %tmp.1057;
+    %tmp.1060 = 825;
+    %tmp.1061 = dup %tmp.1059;
+    %tmp.1062 = aputv %tmp.1061 4 %tmp.1060;
+    %tmp.1063 = 855;
+    %tmp.1064 = dup %tmp.1062;
+    %tmp.1065 = aputv %tmp.1064 5 %tmp.1063;
+    %tmp.1066 = 885;
+    %tmp.1067 = dup %tmp.1065;
+    %tmp.1068 = aputv %tmp.1067 6 %tmp.1066;
+    %tmp.1069 = 915;
+    %tmp.1070 = dup %tmp.1068;
+    %tmp.1071 = aputv %tmp.1070 7 %tmp.1069;
+    %tmp.1072 = 945;
+    %tmp.1073 = dup %tmp.1071;
+    %tmp.1074 = aputv %tmp.1073 8 %tmp.1072;
+    %tmp.1075 = 1005;
+    %tmp.1076 = dup %tmp.1074;
+    %tmp.1077 = aputv %tmp.1076 9 %tmp.1075;
+    %tmp.1078 = 1035;
+    %tmp.1079 = dup %tmp.1077;
+    %tmp.1080 = aputv %tmp.1079 10 %tmp.1078;
+    %tmp.1081 = 1065;
+    %tmp.1082 = dup %tmp.1080;
+    %tmp.1083 = aputv %tmp.1082 11 %tmp.1081;
+    %tmp.1084 = 1095;
+    %tmp.1085 = dup %tmp.1083;
+    %tmp.1086 = aputv %tmp.1085 12 %tmp.1084;
+    %tmp.1087 = 1125;
+    %tmp.1088 = dup %tmp.1086;
+    %tmp.1089 = aputv %tmp.1088 13 %tmp.1087;
+    %tmp.1090 = dup %tmp.1044;
+    %tmp.1091 = aputv %tmp.1090 %tmp.1046 %tmp.1089;
+    %tmp.1092 = dup %tmp.1033;
+    %tmp.1093 = aputv %tmp.1092 13 %tmp.1091;
+    %tmp.1094 = newd 3;
+    %tmp.1096 = const :name;
+    symbol [ name %tmp.1096 155 13 17 const ];
+    %tmp.1097 = "Bus E5 (KDOJ)";
+    %tmp.1098 = dup %tmp.1094;
+    %tmp.1099 = aputv %tmp.1098 %tmp.1096 %tmp.1097;
+    %tmp.1101 = const :routeDesc;
+    symbol [ routeDesc %tmp.1101 156 13 22 const ];
+    %tmp.1102 = "From KDOJ";
+    %tmp.1103 = dup %tmp.1099;
+    %tmp.1104 = aputv %tmp.1103 %tmp.1101 %tmp.1102;
+    %tmp.1106 = const :times;
+    symbol [ times %tmp.1106 157 13 18 const ];
+    %tmp.1107 = newa 14;
+    %tmp.1108 = 460;
+    %tmp.1109 = dup %tmp.1107;
+    %tmp.1110 = aputv %tmp.1109 0 %tmp.1108;
+    %tmp.1111 = 490;
+    %tmp.1112 = dup %tmp.1110;
+    %tmp.1113 = aputv %tmp.1112 1 %tmp.1111;
+    %tmp.1114 = 520;
+    %tmp.1115 = dup %tmp.1113;
+    %tmp.1116 = aputv %tmp.1115 2 %tmp.1114;
+    %tmp.1117 = 550;
+    %tmp.1118 = dup %tmp.1116;
+    %tmp.1119 = aputv %tmp.1118 3 %tmp.1117;
+    %tmp.1120 = 600;
+    %tmp.1121 = dup %tmp.1119;
+    %tmp.1122 = aputv %tmp.1121 4 %tmp.1120;
+    %tmp.1123 = 615;
+    %tmp.1124 = dup %tmp.1122;
+    %tmp.1125 = aputv %tmp.1124 5 %tmp.1123;
+    %tmp.1126 = 630;
+    %tmp.1127 = dup %tmp.1125;
+    %tmp.1128 = aputv %tmp.1127 6 %tmp.1126;
+    %tmp.1129 = 660;
+    %tmp.1130 = dup %tmp.1128;
+    %tmp.1131 = aputv %tmp.1130 7 %tmp.1129;
+    %tmp.1132 = 915;
+    %tmp.1133 = dup %tmp.1131;
+    %tmp.1134 = aputv %tmp.1133 8 %tmp.1132;
+    %tmp.1135 = 945;
+    %tmp.1136 = dup %tmp.1134;
+    %tmp.1137 = aputv %tmp.1136 9 %tmp.1135;
+    %tmp.1138 = 975;
+    %tmp.1139 = dup %tmp.1137;
+    %tmp.1140 = aputv %tmp.1139 10 %tmp.1138;
+    %tmp.1141 = 1020;
+    %tmp.1142 = dup %tmp.1140;
+    %tmp.1143 = aputv %tmp.1142 11 %tmp.1141;
+    %tmp.1144 = 1050;
+    %tmp.1145 = dup %tmp.1143;
+    %tmp.1146 = aputv %tmp.1145 12 %tmp.1144;
+    %tmp.1147 = 1080;
+    %tmp.1148 = dup %tmp.1146;
+    %tmp.1149 = aputv %tmp.1148 13 %tmp.1147;
+    %tmp.1150 = dup %tmp.1104;
+    %tmp.1151 = aputv %tmp.1150 %tmp.1106 %tmp.1149;
+    %tmp.1152 = dup %tmp.1093;
+    %tmp.1153 = aputv %tmp.1152 14 %tmp.1151;
+    %tmp.1154 = newd 3;
+    %tmp.1156 = const :name;
+    symbol [ name %tmp.1156 160 13 17 const ];
+    %tmp.1157 = "Bus E5 (Cluster)";
+    %tmp.1158 = dup %tmp.1154;
+    %tmp.1159 = aputv %tmp.1158 %tmp.1156 %tmp.1157;
+    %tmp.1161 = const :routeDesc;
+    symbol [ routeDesc %tmp.1161 161 13 22 const ];
+    %tmp.1162 = "From Cluster";
+    %tmp.1163 = dup %tmp.1159;
+    %tmp.1164 = aputv %tmp.1163 %tmp.1161 %tmp.1162;
+    %tmp.1166 = const :times;
+    symbol [ times %tmp.1166 162 13 18 const ];
+    %tmp.1167 = newa 12;
+    %tmp.1168 = 490;
+    %tmp.1169 = dup %tmp.1167;
+    %tmp.1170 = aputv %tmp.1169 0 %tmp.1168;
+    %tmp.1171 = 520;
+    %tmp.1172 = dup %tmp.1170;
+    %tmp.1173 = aputv %tmp.1172 1 %tmp.1171;
+    %tmp.1174 = 550;
+    %tmp.1175 = dup %tmp.1173;
+    %tmp.1176 = aputv %tmp.1175 2 %tmp.1174;
+    %tmp.1177 = 580;
+    %tmp.1178 = dup %tmp.1176;
+    %tmp.1179 = aputv %tmp.1178 3 %tmp.1177;
+    %tmp.1180 = 630;
+    %tmp.1181 = dup %tmp.1179;
+    %tmp.1182 = aputv %tmp.1181 4 %tmp.1180;
+    %tmp.1183 = 660;
+    %tmp.1184 = dup %tmp.1182;
+    %tmp.1185 = aputv %tmp.1184 5 %tmp.1183;
+    %tmp.1186 = 945;
+    %tmp.1187 = dup %tmp.1185;
+    %tmp.1188 = aputv %tmp.1187 6 %tmp.1186;
+    %tmp.1189 = 975;
+    %tmp.1190 = dup %tmp.1188;
+    %tmp.1191 = aputv %tmp.1190 7 %tmp.1189;
+    %tmp.1192 = 1005;
+    %tmp.1193 = dup %tmp.1191;
+    %tmp.1194 = aputv %tmp.1193 8 %tmp.1192;
+    %tmp.1195 = 1050;
+    %tmp.1196 = dup %tmp.1194;
+    %tmp.1197 = aputv %tmp.1196 9 %tmp.1195;
+    %tmp.1198 = 1080;
+    %tmp.1199 = dup %tmp.1197;
+    %tmp.1200 = aputv %tmp.1199 10 %tmp.1198;
+    %tmp.1201 = 1110;
+    %tmp.1202 = dup %tmp.1200;
+    %tmp.1203 = aputv %tmp.1202 11 %tmp.1201;
+    %tmp.1204 = dup %tmp.1164;
+    %tmp.1205 = aputv %tmp.1204 %tmp.1166 %tmp.1203;
+    %tmp.1206 = dup %tmp.1153;
+    %tmp.1207 = aputv %tmp.1206 15 %tmp.1205;
+    %tmp.1208 = newd 3;
+    %tmp.1210 = const :name;
+    symbol [ name %tmp.1210 165 13 17 const ];
+    %tmp.1211 = "Bus E6 (KDOJ)";
+    %tmp.1212 = dup %tmp.1208;
+    %tmp.1213 = aputv %tmp.1212 %tmp.1210 %tmp.1211;
+    %tmp.1215 = const :routeDesc;
+    symbol [ routeDesc %tmp.1215 166 13 22 const ];
+    %tmp.1216 = "From KDOJ";
+    %tmp.1217 = dup %tmp.1213;
+    %tmp.1218 = aputv %tmp.1217 %tmp.1215 %tmp.1216;
+    %tmp.1220 = const :times;
+    symbol [ times %tmp.1220 167 13 18 const ];
+    %tmp.1221 = newa 16;
+    %tmp.1222 = 470;
+    %tmp.1223 = dup %tmp.1221;
+    %tmp.1224 = aputv %tmp.1223 0 %tmp.1222;
+    %tmp.1225 = 500;
+    %tmp.1226 = dup %tmp.1224;
+    %tmp.1227 = aputv %tmp.1226 1 %tmp.1225;
+    %tmp.1228 = 530;
+    %tmp.1229 = dup %tmp.1227;
+    %tmp.1230 = aputv %tmp.1229 2 %tmp.1228;
+    %tmp.1231 = 560;
+    %tmp.1232 = dup %tmp.1230;
+    %tmp.1233 = aputv %tmp.1232 3 %tmp.1231;
+    %tmp.1234 = 600;
+    %tmp.1235 = dup %tmp.1233;
+    %tmp.1236 = aputv %tmp.1235 4 %tmp.1234;
+    %tmp.1237 = 615;
+    %tmp.1238 = dup %tmp.1236;
+    %tmp.1239 = aputv %tmp.1238 5 %tmp.1237;
+    %tmp.1240 = 630;
+    %tmp.1241 = dup %tmp.1239;
+    %tmp.1242 = aputv %tmp.1241 6 %tmp.1240;
+    %tmp.1243 = 900;
+    %tmp.1244 = dup %tmp.1242;
+    %tmp.1245 = aputv %tmp.1244 7 %tmp.1243;
+    %tmp.1246 = 930;
+    %tmp.1247 = dup %tmp.1245;
+    %tmp.1248 = aputv %tmp.1247 8 %tmp.1246;
+    %tmp.1249 = 960;
+    %tmp.1250 = dup %tmp.1248;
+    %tmp.1251 = aputv %tmp.1250 9 %tmp.1249;
+    %tmp.1252 = 1020;
+    %tmp.1253 = dup %tmp.1251;
+    %tmp.1254 = aputv %tmp.1253 10 %tmp.1252;
+    %tmp.1255 = 1080;
+    %tmp.1256 = dup %tmp.1254;
+    %tmp.1257 = aputv %tmp.1256 11 %tmp.1255;
+    %tmp.1258 = 1185;
+    %tmp.1259 = dup %tmp.1257;
+    %tmp.1260 = aputv %tmp.1259 12 %tmp.1258;
+    %tmp.1261 = 1200;
+    %tmp.1262 = dup %tmp.1260;
+    %tmp.1263 = aputv %tmp.1262 13 %tmp.1261;
+    %tmp.1264 = 1320;
+    %tmp.1265 = dup %tmp.1263;
+    %tmp.1266 = aputv %tmp.1265 14 %tmp.1264;
+    %tmp.1267 = 1380;
+    %tmp.1268 = dup %tmp.1266;
+    %tmp.1269 = aputv %tmp.1268 15 %tmp.1267;
+    %tmp.1270 = dup %tmp.1218;
+    %tmp.1271 = aputv %tmp.1270 %tmp.1220 %tmp.1269;
+    %tmp.1272 = dup %tmp.1207;
+    %tmp.1273 = aputv %tmp.1272 16 %tmp.1271;
+    %tmp.1274 = newd 3;
+    %tmp.1276 = const :name;
+    symbol [ name %tmp.1276 170 13 17 const ];
+    %tmp.1277 = "Bus E6 (CP)";
+    %tmp.1278 = dup %tmp.1274;
+    %tmp.1279 = aputv %tmp.1278 %tmp.1276 %tmp.1277;
+    %tmp.1281 = const :routeDesc;
+    symbol [ routeDesc %tmp.1281 171 13 22 const ];
+    %tmp.1282 = "From CP (FABU)";
+    %tmp.1283 = dup %tmp.1279;
+    %tmp.1284 = aputv %tmp.1283 %tmp.1281 %tmp.1282;
+    %tmp.1286 = const :times;
+    symbol [ times %tmp.1286 172 13 18 const ];
+    %tmp.1287 = newa 3;
+    %tmp.1288 = 1200;
+    %tmp.1289 = dup %tmp.1287;
+    %tmp.1290 = aputv %tmp.1289 0 %tmp.1288;
+    %tmp.1291 = 1320;
+    %tmp.1292 = dup %tmp.1290;
+    %tmp.1293 = aputv %tmp.1292 1 %tmp.1291;
+    %tmp.1294 = 1380;
+    %tmp.1295 = dup %tmp.1293;
+    %tmp.1296 = aputv %tmp.1295 2 %tmp.1294;
+    %tmp.1297 = dup %tmp.1284;
+    %tmp.1298 = aputv %tmp.1297 %tmp.1286 %tmp.1296;
+    %tmp.1299 = dup %tmp.1273;
+    %tmp.1300 = aputv %tmp.1299 17 %tmp.1298;
+    ret %tmp.1300;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_79_24_175_0_stop:
+}
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 177; @symbol_functiondef = [getNextBusInfo,177,9,23]; @symbol_param<0> = [route,177,24,29]; ]
+function getNextBusInfo(route) {
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 178 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_stop" ]
+    %clock.1 = local;
+    symbol [ clock %clock.1 178 8 13 ];
+    symbol [ System %tmp.1 178 16 22 ];
+    %tmp.1 = getm $.Toybox.System;
+    symbol [ getClockTime %tmp.2 178 23 35 ];
+    %tmp.2 = getv function %tmp.1 :getClockTime;
+    %tmp.3 = invoke %tmp.1 %tmp.2();
+    lputv %clock.1 %tmp.3;
+    symbol [ clock %clock.1 178 8 13 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 179 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_stop" ]
+    %currentMins.2 = local;
+    symbol [ currentMins %currentMins.2 179 8 19 ];
+    %tmp.4 = lgetv %clock.1;
+    symbol [ clock %tmp.4 179 23 28 ];
+    symbol [ hour %tmp.5 179 29 33 ];
+    %tmp.5 = getv %tmp.4 :hour;
+    %tmp.6 = 60;
+    %tmp.7 = mul %tmp.5 %tmp.6;
+    %tmp.8 = lgetv %clock.1;
+    symbol [ clock %tmp.8 179 42 47 ];
+    symbol [ min %tmp.9 179 48 51 ];
+    %tmp.9 = getv %tmp.8 :min;
+    %tmp.10 = add %tmp.7 %tmp.9;
+    lputv %currentMins.2 %tmp.10;
+    symbol [ currentMins %currentMins.2 179 8 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 180 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_stop" ]
+    %schedule.3 = local;
+    symbol [ schedule %schedule.3 180 8 16 ];
+    %tmp.11 = lgetv %route;
+    symbol [ route %tmp.11 180 19 24 ];
+    %tmp.13 = const :times;
+    symbol [ times %tmp.13 180 26 31 const ];
+    %tmp.14 = agetv %tmp.11 %tmp.13;
+    lputv %schedule.3 %tmp.14;
+    symbol [ schedule %schedule.3 180 8 16 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 182 4 ]
+    for @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_test @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_incr @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_init:
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_begin" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_end" ]
+    %i.4 = local;
+    symbol [ i %i.4 182 13 14 ];
+    %tmp.15 = 0;
+    lputv %i.4 %tmp.15;
+    symbol [ i %i.4 182 13 14 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_test:
+    %tmp.16 = lgetv %i.4;
+    symbol [ i %tmp.16 182 20 21 ];
+    %tmp.17 = lgetv %schedule.3;
+    symbol [ schedule %tmp.17 182 24 32 ];
+    symbol [ size %tmp.18 182 33 37 ];
+    %tmp.18 = getv function %tmp.17 :size;
+    %tmp.19 = invoke %tmp.17 %tmp.18();
+    %tmp.20 = lt %tmp.16 %tmp.19;
+    bf %tmp.20 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_begin:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 183 8 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_stop" ]
+    %busMins.5 = local;
+    symbol [ busMins %busMins.5 183 12 19 ];
+    %tmp.21 = lgetv %schedule.3;
+    symbol [ schedule %tmp.21 183 22 30 ];
+    %tmp.22 = lgetv %i.4;
+    symbol [ i %tmp.22 183 31 32 ];
+    %tmp.23 = agetv %tmp.21 %tmp.22;
+    lputv %busMins.5 %tmp.23;
+    symbol [ busMins %busMins.5 183 12 19 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 185 8 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_stop" ]
+    %today.6 = local;
+    symbol [ today %today.6 185 12 17 ];
+    symbol [ Gregorian %tmp.24 185 20 29 ];
+    %tmp.24 = getm $.Toybox.Time.Gregorian;
+    symbol [ info %tmp.25 185 30 34 ];
+    %tmp.25 = getv function %tmp.24 :info;
+    symbol [ Time %tmp.26 185 35 39 ];
+    %tmp.26 = getm $.Toybox.Time;
+    symbol [ now %tmp.27 185 40 43 ];
+    %tmp.27 = getv function %tmp.26 :now;
+    %tmp.28 = invoke %tmp.26 %tmp.27();
+    symbol [ Time %tmp.29 185 47 51 ];
+    %tmp.29 = getm $.Toybox.Time;
+    symbol [ FORMAT_SHORT %tmp.30 185 52 64 ];
+    %tmp.30 = getv %tmp.29 :FORMAT_SHORT;
+    %tmp.31 = invoke %tmp.24 %tmp.25(%tmp.28, %tmp.30);
+    lputv %today.6 %tmp.31;
+    symbol [ today %today.6 185 12 17 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 186 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_stmt:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_104_begin:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_87_begin:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_71_begin:
+    %tmp.32 = lgetv %route;
+    symbol [ route %tmp.32 186 12 17 ];
+    %tmp.34 = const :name;
+    symbol [ name %tmp.34 186 19 23 const ];
+    %tmp.35 = agetv %tmp.32 %tmp.34;
+    symbol [ find %tmp.36 186 25 29 ];
+    %tmp.36 = getv function %tmp.35 :find;
+    %tmp.37 = "Bus C";
+    %tmp.38 = invoke %tmp.35 %tmp.36(%tmp.37);
+    %tmp.39 = null;
+    %tmp.40 = ne %tmp.38 %tmp.39;
+    bf %tmp.40 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_50_186_71_true:
+    %tmp.41 = lgetv %today.6;
+    symbol [ today %tmp.41 186 50 55 ];
+    symbol [ day_of_week %tmp.42 186 56 67 ];
+    %tmp.42 = getv %tmp.41 :day_of_week;
+    %tmp.43 = 6;
+    %tmp.44 = eq %tmp.42 %tmp.43;
+    push %tmp.44;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_50_186_71_end:
+    %tmp.45 = phi [%tmp.40 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_71_begin] [%tmp.44 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_50_186_71_true] [%tmp.45 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_50_186_71_end];
+    bf %tmp.45 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_76_186_87_true:
+    %tmp.46 = lgetv %busMins.5;
+    symbol [ busMins %tmp.46 186 76 83 ];
+    %tmp.47 = 760;
+    %tmp.48 = gte %tmp.46 %tmp.47;
+    push %tmp.48;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_76_186_87_end:
+    %tmp.49 = phi [%tmp.45 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_87_begin] [%tmp.48 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_76_186_87_true] [%tmp.49 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_76_186_87_end];
+    bf %tmp.49 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_94_186_104_true:
+    %tmp.50 = lgetv %busMins.5;
+    symbol [ busMins %tmp.50 186 94 101 ];
+    %tmp.51 = 840;
+    %tmp.52 = lt %tmp.50 %tmp.51;
+    push %tmp.52;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_94_186_104_end:
+    %tmp.53 = phi [%tmp.49 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_12_186_104_begin] [%tmp.52 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_94_186_104_true] [%tmp.53 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_94_186_104_end];
+    bf %tmp.53 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_109_188_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 187 12 ]
+    goto break @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_incr;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_109_188_8_stop:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_186_8_188_8_if_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 190 8 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_8_196_8_if_stmt:
+    %tmp.54 = lgetv %busMins.5;
+    symbol [ busMins %tmp.54 190 12 19 ];
+    %tmp.55 = lgetv %currentMins.2;
+    symbol [ currentMins %tmp.55 190 23 34 ];
+    %tmp.56 = gte %tmp.54 %tmp.55;
+    bf %tmp.56 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_8_196_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_8_196_8_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_36_196_8_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 191 12 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_36_196_8_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_36_196_8_stop" ]
+    %diff.7 = local;
+    symbol [ diff %diff.7 191 16 20 ];
+    %tmp.57 = lgetv %busMins.5;
+    symbol [ busMins %tmp.57 191 23 30 ];
+    %tmp.58 = lgetv %currentMins.2;
+    symbol [ currentMins %tmp.58 191 33 44 ];
+    %tmp.59 = sub %tmp.57 %tmp.58;
+    lputv %diff.7 %tmp.59;
+    symbol [ diff %diff.7 191 16 20 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 192 12 ]
+    %tmp.60 = newd 2;
+    %tmp.62 = const :timeStr;
+    symbol [ timeStr %tmp.62 193 17 24 const ];
+    %tmp.63 = self;
+    symbol [ formatMinutes %tmp.64 193 28 41 ];
+    %tmp.64 = getv function %tmp.63 :formatMinutes;
+    %tmp.65 = lgetv %busMins.5;
+    symbol [ busMins %tmp.65 193 42 49 ];
+    %tmp.66 = invoke %tmp.63 %tmp.64(%tmp.65);
+    %tmp.67 = dup %tmp.60;
+    %tmp.68 = aputv %tmp.67 %tmp.62 %tmp.66;
+    %tmp.70 = const :countdown;
+    symbol [ countdown %tmp.70 194 17 26 const ];
+    %tmp.71 = lgetv %diff.7;
+    symbol [ diff %tmp.71 194 30 34 ];
+    %tmp.72 = dup %tmp.68;
+    %tmp.73 = aputv %tmp.72 %tmp.70 %tmp.71;
+    ret %tmp.73;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_36_196_8_stop:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_8_196_8_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_190_8_196_8_if_end:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_46_197_4_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_incr:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 182 ]
+    %tmp.76 = lgetv %i.4;
+    symbol [ i %tmp.76 182 41 42 ];
+    %tmp.77 = add %tmp.76 1;
+    lputv %i.4 %tmp.77;
+    symbol [ i %i.4 182 41 42 ];
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_test;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_182_4_197_4_for_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 198 4 ]
+    %tmp.78 = null;
+    ret %tmp.78;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_177_31_199_0_stop:
+}
+[ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 201; @symbol_functiondef = [formatMinutes,201,9,22]; @symbol_param<0> = [totalMins,201,23,32]; ]
 function formatMinutes(totalMins) {
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 71 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 202 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_stop" ]
     %h.1 = local;
-    symbol [ h %h.1 71 8 9 ];
+    symbol [ h %h.1 202 8 9 ];
     %tmp.1 = lgetv %totalMins;
-    symbol [ totalMins %tmp.1 71 12 21 ];
+    symbol [ totalMins %tmp.1 202 12 21 ];
     %tmp.2 = 60;
     %tmp.3 = div %tmp.1 %tmp.2;
     lputv %h.1 %tmp.3;
-    symbol [ h %h.1 71 8 9 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 72 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    symbol [ h %h.1 202 8 9 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 203 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_stop" ]
     %m.2 = local;
-    symbol [ m %m.2 72 8 9 ];
+    symbol [ m %m.2 203 8 9 ];
     %tmp.4 = lgetv %totalMins;
-    symbol [ totalMins %tmp.4 72 12 21 ];
+    symbol [ totalMins %tmp.4 203 12 21 ];
     %tmp.5 = 60;
     %tmp.6 = mod %tmp.4 %tmp.5;
     lputv %m.2 %tmp.6;
-    symbol [ m %m.2 72 8 9 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 73 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    symbol [ m %m.2 203 8 9 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 204 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_stop" ]
     %suffix.3 = local;
-    symbol [ suffix %suffix.3 73 8 14 ];
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_begin:
+    symbol [ suffix %suffix.3 204 8 14 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_begin:
     %tmp.7 = lgetv %h.1;
-    symbol [ h %tmp.7 73 18 19 ];
+    symbol [ h %tmp.7 204 18 19 ];
     %tmp.8 = 12;
     %tmp.9 = gte %tmp.7 %tmp.8;
-    bf %tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_true:
+    bf %tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_true:
     %tmp.10 = "PM";
     push %tmp.10;
-    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_else_false:
     %tmp.11 = "AM";
     push %tmp.11;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end:
-    %tmp.12 = phi [%tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_begin] [%tmp.10 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_true] [%tmp.11 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_else_false] [%tmp.12 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_73_17_73_36_end];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_end:
+    %tmp.12 = phi [%tmp.9 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_begin] [%tmp.10 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_true] [%tmp.11 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_else_false] [%tmp.12 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_204_17_204_36_end];
     lputv %suffix.3 %tmp.12;
-    symbol [ suffix %suffix.3 73 8 14 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 74 4 ]
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_stmt:
+    symbol [ suffix %suffix.3 204 8 14 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 205 4 ]
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_4_205_30_if_stmt:
     %tmp.13 = lgetv %h.1;
-    symbol [ h %tmp.13 74 8 9 ];
+    symbol [ h %tmp.13 205 8 9 ];
     %tmp.14 = 12;
     %tmp.15 = gt %tmp.13 %tmp.14;
-    bf %tmp.15 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_true:
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_16_74_30_start:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 74 18 ]
+    bf %tmp.15 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_4_205_30_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_4_205_30_if_true:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_16_205_30_start:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 205 18 ]
     %tmp.16 = lgetv %h.1;
-    symbol [ h %tmp.16 74 22 23 ];
+    symbol [ h %tmp.16 205 22 23 ];
     %tmp.17 = 12;
     %tmp.18 = sub %tmp.16 %tmp.17;
     lputv %h.1 %tmp.18;
-    symbol [ h %h.1 74 18 19 ];
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_16_74_30_stop:
-    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_74_4_74_30_if_end:
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 75 4 ]
-    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop" ]
+    symbol [ h %h.1 205 18 19 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_16_205_30_stop:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_4_205_30_if_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_205_4_205_30_if_end:
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 206 4 ]
+    [ "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_start" "C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_stop" ]
     %mStr.4 = local;
-    symbol [ mStr %mStr.4 75 8 12 ];
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_begin:
+    symbol [ mStr %mStr.4 206 8 12 ];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_begin:
     %tmp.19 = lgetv %m.2;
-    symbol [ m %tmp.19 75 16 17 ];
+    symbol [ m %tmp.19 206 16 17 ];
     %tmp.20 = 10;
     %tmp.21 = lt %tmp.19 %tmp.20;
-    bf %tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_true:
+    bf %tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_else_false;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_true:
     %tmp.22 = "0";
     %tmp.23 = lgetv %m.2;
-    symbol [ m %tmp.23 75 33 34 ];
+    symbol [ m %tmp.23 206 33 34 ];
     %tmp.24 = add %tmp.22 %tmp.23;
     push %tmp.24;
-    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false:
+    goto @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_end;
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_else_false:
     %tmp.25 = lgetv %m.2;
-    symbol [ m %tmp.25 75 38 39 ];
-    symbol [ toString %tmp.26 75 40 48 ];
+    symbol [ m %tmp.25 206 38 39 ];
+    symbol [ toString %tmp.26 206 40 48 ];
     %tmp.26 = getv function %tmp.25 :toString;
     %tmp.27 = invoke %tmp.25 %tmp.26();
     push %tmp.27;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end:
-    %tmp.28 = phi [%tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_begin] [%tmp.24 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_true] [%tmp.27 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_else_false] [%tmp.28 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_75_15_75_49_end];
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_end:
+    %tmp.28 = phi [%tmp.21 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_begin] [%tmp.24 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_true] [%tmp.27 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_else_false] [%tmp.28 @C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_206_15_206_49_end];
     lputv %mStr.4 %tmp.28;
-    symbol [ mStr %mStr.4 75 8 12 ];
-[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 76 4 ]
+    symbol [ mStr %mStr.4 206 8 12 ];
+[ "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc" 207 4 ]
     %tmp.29 = lgetv %h.1;
-    symbol [ h %tmp.29 76 11 12 ];
-    symbol [ toString %tmp.30 76 13 21 ];
+    symbol [ h %tmp.29 207 11 12 ];
+    symbol [ toString %tmp.30 207 13 21 ];
     %tmp.30 = getv function %tmp.29 :toString;
     %tmp.31 = invoke %tmp.29 %tmp.30();
     %tmp.32 = ":";
     %tmp.33 = add %tmp.31 %tmp.32;
     %tmp.34 = lgetv %mStr.4;
-    symbol [ mStr %tmp.34 76 32 36 ];
+    symbol [ mStr %tmp.34 207 32 36 ];
     %tmp.35 = add %tmp.33 %tmp.34;
     %tmp.36 = " ";
     %tmp.37 = add %tmp.35 %tmp.36;
     %tmp.38 = lgetv %suffix.3;
-    symbol [ suffix %tmp.38 76 45 51 ];
+    symbol [ suffix %tmp.38 207 45 51 ];
     %tmp.39 = add %tmp.37 %tmp.38;
     ret %tmp.39;
-C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_70_34_77_0_stop:
+C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_201_34_208_0_stop:
 }
 [ @file = "C:\Users\User\Desktop\garminProject\garmin\source\garminView.mc"; @line = 1; ]
 <init> {
