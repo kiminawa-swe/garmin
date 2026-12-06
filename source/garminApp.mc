@@ -1,6 +1,5 @@
-import Toybox.Application;
-import Toybox.Lang;
-import Toybox.WatchUi;
+using Toybox.Application;
+using Toybox.WatchUi;
 
 class garminApp extends Application.AppBase {
 
@@ -8,21 +7,23 @@ class garminApp extends Application.AppBase {
         AppBase.initialize();
     }
 
-    // onStart() is called on application start up
-    function onStart(state as Dictionary?) as Void {
+    function onStart(state) {
     }
 
-    // onStop() is called when your application is exiting
-    function onStop(state as Dictionary?) as Void {
+    function onStop(state) {
     }
 
-    // Return the initial view of your application here
-    function getInitialView() as [Views] or [Views, InputDelegates] {
-        return [ new garminView() ];
+    // Return BOTH the main view and the button delegate here
+    function getInitialView() {
+        return [ new garminView(), new ShuttleDelegate() ];
     }
 
+    // Glance view shown in the watch's widget roll
+    function getGlanceView() {
+        return [ new ShuttleGlanceView() ];
+    }
 }
 
-function getApp() as garminApp {
-    return Application.getApp() as garminApp;
+function getApp() {
+    return Application.getApp();
 }
