@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\User\Desktop\garminProject\garmin\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="1" lineNum="27" parent="globals" pc="268435457" symbol="getApp"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="1" lineNum="28" parent="globals" pc="268435467" symbol="getApp"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="2" lineNum="30" parent="globals/garminView" pc="268435483" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="3" lineNum="59" parent="globals/ShuttleDelegate" pc="268435502" symbol="&lt;init&gt;"/>
+        <entry filename="c:\\Users\\User\\Desktop\\garminProject\\garmin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="4" lineNum="630" parent="globals/Rez" pc="268435521" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="201" parent="globals" pc="268435545" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="202" parent="globals" pc="268435557" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="203" parent="globals" pc="268435567" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="204" parent="globals" pc="268435577" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="205" parent="globals" pc="268435603" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="205" parent="globals" pc="268435614" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="206" parent="globals" pc="268435624" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="5" lineNum="207" parent="globals" pc="268435659" symbol="formatMinutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="6" lineNum="9" parent="globals/ShuttleGlanceView" pc="268435689" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="7" lineNum="4" parent="globals/garminApp" pc="268435708" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="8" lineNum="79" parent="globals" pc="268435727" symbol="getAllRoutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="8" lineNum="80" parent="globals" pc="268435737" symbol="getAllRoutes"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="177" parent="globals" pc="268440941" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="178" parent="globals" pc="268440953" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="179" parent="globals" pc="268440970" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="180" parent="globals" pc="268440995" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="182" parent="globals" pc="268441005" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="183" parent="globals" pc="268441029" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="185" parent="globals" pc="268441036" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="186" parent="globals" pc="268441073" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="187" parent="globals" pc="268441139" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="190" parent="globals" pc="268441142" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="191" parent="globals" pc="268441150" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="192" parent="globals" pc="268441157" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="9" lineNum="198" parent="globals" pc="268441208" symbol="getNextBusInfo"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="10" lineNum="31" parent="globals/garminView" pc="268441210" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="10" lineNum="32" parent="globals/garminView" pc="268441212" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="35" parent="globals/garminView" pc="268441231" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="36" parent="globals/garminView" pc="268441235" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="37" parent="globals/garminView" pc="268441257" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="39" parent="globals/garminView" pc="268441269" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="40" parent="globals/garminView" pc="268441282" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="42" parent="globals/garminView" pc="268441295" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="43" parent="globals/garminView" pc="268441317" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="44" parent="globals/garminView" pc="268441369" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="46" parent="globals/garminView" pc="268441421" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="47" parent="globals/garminView" pc="268441436" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="48" parent="globals/garminView" pc="268441443" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="49" parent="globals/garminView" pc="268441495" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="51" parent="globals/garminView" pc="268441562" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="54" parent="globals/garminView" pc="268441611" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="11" lineNum="55" parent="globals/garminView" pc="268441660" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="12" lineNum="64" parent="globals/ShuttleDelegate" pc="268441710" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="12" lineNum="65" parent="globals/ShuttleDelegate" pc="268441714" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="12" lineNum="66" parent="globals/ShuttleDelegate" pc="268441736" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="12" lineNum="67" parent="globals/ShuttleDelegate" pc="268441764" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="12" lineNum="68" parent="globals/ShuttleDelegate" pc="268441780" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="13" lineNum="60" parent="globals/ShuttleDelegate" pc="268441783" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="13" lineNum="61" parent="globals/ShuttleDelegate" pc="268441785" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="14" lineNum="71" parent="globals/ShuttleDelegate" pc="268441804" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="14" lineNum="72" parent="globals/ShuttleDelegate" pc="268441808" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="14" lineNum="73" parent="globals/ShuttleDelegate" pc="268441830" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="14" lineNum="74" parent="globals/ShuttleDelegate" pc="268441855" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="14" lineNum="75" parent="globals/ShuttleDelegate" pc="268441871" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="15" lineNum="10" parent="globals/ShuttleGlanceView" pc="268441874" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="15" lineNum="11" parent="globals/ShuttleGlanceView" pc="268441876" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="14" parent="globals/ShuttleGlanceView" pc="268441895" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="15" parent="globals/ShuttleGlanceView" pc="268441899" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="16" parent="globals/ShuttleGlanceView" pc="268441912" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="18" parent="globals/ShuttleGlanceView" pc="268441925" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="19" parent="globals/ShuttleGlanceView" pc="268441947" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="21" parent="globals/ShuttleGlanceView" pc="268441987" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="22" parent="globals/ShuttleGlanceView" pc="268442002" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="23" parent="globals/ShuttleGlanceView" pc="268442009" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminView.mc" id="16" lineNum="25" parent="globals/ShuttleGlanceView" pc="268442071" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="18" lineNum="17" parent="globals/garminApp" pc="268442109" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="18" lineNum="18" parent="globals/garminApp" pc="268442111" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="19" lineNum="6" parent="globals/garminApp" pc="268442178" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="19" lineNum="7" parent="globals/garminApp" pc="268442180" symbol="initialize"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="20" lineNum="22" parent="globals/garminApp" pc="268442199" symbol="getGlanceView"/>
+        <entry filename="C:\\Users\\User\\Desktop\\garminProject\\garmin\\source\\garminApp.mc" id="20" lineNum="23" parent="globals/garminApp" pc="268442201" symbol="getGlanceView"/>
+        <entry filename="c:\\Users\\User\\Desktop\\garminProject\\garmin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="22" lineNum="636" parent="globals/Rez/Layouts" pc="268442238" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\User\\Desktop\\garminProject\\garmin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="22" lineNum="637" parent="globals/Rez/Layouts" pc="268442250" symbol="WatchFace"/>
+        <entry filename="c:\\Users\\User\\Desktop\\garminProject\\garmin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="22" lineNum="639" parent="globals/Rez/Layouts" pc="268442403" symbol="WatchFace"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="10" object="true" symbol="garminApp"/>
+        <entry id="18" symbol="times"/>
+        <entry id="8388924" module="true" symbol="Gregorian"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="20" symbol="countdown"/>
+        <entry field="true" id="16" symbol="AppName"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="9" method="true" symbol="formatMinutes"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
+        <entry field="true" id="8389065" symbol="locY"/>
+        <entry field="true" id="8389064" symbol="locX"/>
+        <entry id="11" object="true" symbol="garminView"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389348" symbol="font"/>
+        <entry id="8389079" method="true" symbol="onPreviousPage"/>
+        <entry id="8389275" method="true" symbol="getApp"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="6" object="true" symbol="ShuttleDelegate"/>
+        <entry field="true" id="8389063" symbol="identifier"/>
+        <entry id="8389349" symbol="justification"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="17" symbol="routeDesc"/>
+        <entry id="7" object="true" symbol="ShuttleGlanceView"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="15" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="19" symbol="timeStr"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="8389279" method="true" symbol="onStart"/>
+        <entry field="true" id="8388892" symbol="name"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="8389281" method="true" symbol="onStop"/>
+        <entry field="true" id="8389347" symbol="color"/>
+        <entry id="14" module="true" symbol="Layouts"/>
+        <entry field="true" id="8" symbol="currentRouteIndex"/>
+        <entry id="12" method="true" symbol="getAllRoutes"/>
+        <entry id="8391457" method="true" symbol="getGlanceView"/>
+        <entry id="8389078" method="true" symbol="onNextPage"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry id="13" method="true" symbol="getNextBusInfo"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435688" name="totalMins" stackId="1" startPc="268435545"/>
+        <entry endPc="268435688" name="h" stackId="2" startPc="268435557"/>
+        <entry endPc="268435688" name="m" stackId="3" startPc="268435557"/>
+        <entry endPc="268435688" name="suffix" stackId="4" startPc="268435557"/>
+        <entry endPc="268435688" name="mStr" stackId="5" startPc="268435557"/>
+        <entry arg="true" endPc="268441209" name="route" stackId="1" startPc="268440941"/>
+        <entry endPc="268441209" name="clock" stackId="2" startPc="268440953"/>
+        <entry endPc="268441209" name="currentMins" stackId="3" startPc="268440953"/>
+        <entry endPc="268441209" name="schedule" stackId="4" startPc="268440953"/>
+        <entry endPc="268441207" name="i" stackId="5" startPc="268441029"/>
+        <entry endPc="268441194" name="busMins" stackId="6" startPc="268441029"/>
+        <entry endPc="268441194" name="today" stackId="7" startPc="268441029"/>
+        <entry endPc="268441194" name="diff" stackId="8" startPc="268441150"/>
+        <entry arg="true" endPc="268441709" name="dc" stackId="1" startPc="268441231"/>
+        <entry endPc="268441708" name="routes" stackId="2" startPc="268441235"/>
+        <entry endPc="268441708" name="route" stackId="3" startPc="268441235"/>
+        <entry endPc="268441708" name="nextBus" stackId="4" startPc="268441235"/>
+        <entry endPc="268441782" name="total" stackId="1" startPc="268441714"/>
+        <entry endPc="268441873" name="total" stackId="1" startPc="268441808"/>
+        <entry arg="true" endPc="268442108" name="dc" stackId="1" startPc="268441895"/>
+        <entry endPc="268442107" name="routes" stackId="2" startPc="268441899"/>
+        <entry endPc="268442107" name="route" stackId="3" startPc="268441899"/>
+        <entry endPc="268442107" name="nextBus" stackId="4" startPc="268441899"/>
+        <entry arg="true" endPc="268442419" name="dc" stackId="1" startPc="268442238"/>
+        <entry endPc="268442419" name="rez_cmp_local_text_TimeLabel" stackId="2" startPc="268442250"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B3869-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="63" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/garminView" offset="182" parentId="globals" symbolId="garminView" type="class"/>
+        <dataEntry label="globals/ShuttleDelegate" offset="237" parentId="globals" symbolId="ShuttleDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="300" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/ShuttleGlanceView" offset="355" parentId="globals" symbolId="ShuttleGlanceView" type="class"/>
+        <dataEntry label="globals/garminApp" offset="410" parentId="globals" symbolId="garminApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="489" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="528" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="567" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435482" name="getApp" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435501" name="&lt;init&gt;" parent="garminView" startPc="268435483">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435520" name="&lt;init&gt;" parent="ShuttleDelegate" startPc="268435502">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435544" name="&lt;init&gt;" parent="Rez" startPc="268435521">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435688" name="formatMinutes" startPc="268435545">
+            <param id="totalMins"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435707" name="&lt;init&gt;" parent="ShuttleGlanceView" startPc="268435689">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435726" name="&lt;init&gt;" parent="garminApp" startPc="268435708">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440940" name="getAllRoutes" startPc="268435727">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441209" name="getNextBusInfo" startPc="268440941">
+            <param id="route"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441230" name="initialize" parent="garminView" startPc="268441210">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441709" name="onUpdate" parent="garminView" startPc="268441231">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441782" name="onPreviousPage" parent="ShuttleDelegate" startPc="268441710">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441803" name="initialize" parent="ShuttleDelegate" startPc="268441783">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441873" name="onNextPage" parent="ShuttleDelegate" startPc="268441804">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441894" name="initialize" parent="ShuttleGlanceView" startPc="268441874">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442108" name="onUpdate" parent="ShuttleGlanceView" startPc="268441895">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStart" parent="garminApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442177" name="getInitialView" parent="garminApp" startPc="268442109">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442198" name="initialize" parent="garminApp" startPc="268442178">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442237" name="getGlanceView" parent="garminApp" startPc="268442199">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="onStop" parent="garminApp">
+            <param id="state"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442419" name="WatchFace" parent="Layouts" startPc="268442238">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

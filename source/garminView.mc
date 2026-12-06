@@ -12,7 +12,7 @@ class ShuttleGlanceView extends WatchUi.GlanceView {
     }
 
     function onUpdate(dc) {
-        var routes = getAllRoutes();
+        var routes = getActiveRoutes();
         var route = routes[currentRouteIndex];
         
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
@@ -36,7 +36,7 @@ class garminView extends WatchUi.View {
         dc.setColor(Graphics.COLOR_BLACK, Graphics.COLOR_BLACK);
         dc.clear();
 
-        var routes = getAllRoutes();
+        var routes = getActiveRoutes();
         var route = routes[currentRouteIndex];
 
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_TRANSPARENT);
@@ -62,21 +62,50 @@ class ShuttleDelegate extends WatchUi.BehaviorDelegate {
     }
 
     function onPreviousPage() {
-        var total = getAllRoutes().size();
+        var total = getActiveRoutes().size();
         currentRouteIndex = (currentRouteIndex - 1 + total) % total;
         WatchUi.requestUpdate();
         return true;
     }
 
     function onNextPage() {
-        var total = getAllRoutes().size();
+        var total = getActiveRoutes().size();
         currentRouteIndex = (currentRouteIndex + 1) % total;
         WatchUi.requestUpdate();
         return true;
     }
 }
 
-function getAllRoutes() {
+function getActiveRoutes() {
+
+    var today = Gregorian.info(Time.now(), Time.FORMAT_SHORT);
+    var isWeekend = (today.day_of_week == 7 || today.day_of_week == 1); // Adjust depending on system day mapping (e.g. Sat/Sun)
+
+    if(isWeekend){
+        return [
+            {
+                :name => "Weekend E1 (KDOJ)",
+                :routeDesc => "To Kolej 9/10",
+                :times => [450, 540, 660, 780, 900, 1020] // 7:30, 9:00, 11:00, 13:00, 15:00, 17:00[cite: 20]
+            },
+            {
+                :name => "Weekend E1 (9/10)",
+                :routeDesc => "To KDOJ",
+                :times => [480, 570, 690, 810, 930, 1050] // 8:00, 9:30, 11:30, 13:30, 15:30, 17:30[cite: 20]
+            },
+            {
+                :name => "Weekend E2 (KDOJ)",
+                :routeDesc => "To Kolej 9/10",
+                :times => [480, 600, 720, 840, 960, 1080] // 8:00, 10:00, 12:00, 14:00, 16:00, 18:00[cite: 21]
+            },
+            {
+                :name => "Weekend E2 (9/10)",
+                :routeDesc => "To KDOJ",
+                :times => [510, 630, 750, 870, 990, 1110] // 8:30, 10:30, 12:30, 14:30, 16:30, 18:30[cite: 21]
+            }
+        ];
+    }
+    else{
     return [
         // --- BUS C ROUTES ---
         {
@@ -92,7 +121,7 @@ function getAllRoutes() {
         {
             :name => "Bus C2 (K9/10)",
             :routeDesc => "From Kolej 9/10",
-            :times => [430, 445, 460, 475, 490, 505, 520, 535, 550, 565, 580, 595, 685, 705, 725, 745, 765, 805, 825, 845, 865, 885, 990, 1035, 1200, 1215, 1320, 1380]
+            :times => [430, 445, 460, 475, 490, 505, 520, 535, 550, 565, 580, 595, 685, 705, 725, 745, 765, 805, 825, 845, 865, 885, 990, 1035, 1200, 1215]
         },
         {
             :name => "Bus C2 (CP)",
@@ -164,14 +193,15 @@ function getAllRoutes() {
         {
             :name => "Bus E6 (KDOJ)",
             :routeDesc => "From KDOJ",
-            :times => [470, 500, 530, 560, 600, 615, 630, 900, 930, 960, 1020, 1080, 1185, 1200, 1320, 1380]
+            :times => [470, 500, 530, 560, 600, 615, 630, 900, 930, 960, 1020, 1080, 1185, 1215]
         },
         {
             :name => "Bus E6 (CP)",
             :routeDesc => "From CP (FABU)",
             :times => [1200, 1320, 1380]
-        }
-    ];
+        
+    }
+    ];}
 }
 
 function getNextBusInfo(route) {
