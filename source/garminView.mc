@@ -197,13 +197,13 @@ function getActiveRoutes() {
         },
         {
             :name => "E6 (Cluster)",
-            :routeDesc => "To KDOJ (via D05 Jln Amal)",
+            :routeDesc => "From cluster",
             :times => [500, 560, 600, 660, 930, 1020, 1080]
             // 8:20 9:20 10:00 11:00 | 15:30 17:00 18:00
         },
         {
-            :name => "E6 Night (KDOJ)",
-            :routeDesc => "To CP (FABU)",
+            :name => "E6 night (KDOJ)",
+            :routeDesc => "From KDOJ",
             :times => [1185, 1215]
             // 19:45 20:15
         },

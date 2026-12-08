@@ -1663,7 +1663,7 @@ C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_108_8_216_6_star
     %tmp.1060 = aputv %tmp.1059 %tmp.1057 %tmp.1058;
     %tmp.1062 = const :routeDesc;
     symbol [ routeDesc %tmp.1062 200 13 22 const ];
-    %tmp.1063 = "To KDOJ (via D05 Jln Amal)";
+    %tmp.1063 = "From cluster";
     %tmp.1064 = dup %tmp.1060;
     %tmp.1065 = aputv %tmp.1064 %tmp.1062 %tmp.1063;
     %tmp.1067 = const :times;
@@ -1697,12 +1697,12 @@ C__Users_User_Desktop_garminProject_garmin_source_garminView_mc_108_8_216_6_star
     %tmp.1094 = newd 3;
     %tmp.1096 = const :name;
     symbol [ name %tmp.1096 205 13 17 const ];
-    %tmp.1097 = "E6 Night (KDOJ)";
+    %tmp.1097 = "E6 night (KDOJ)";
     %tmp.1098 = dup %tmp.1094;
     %tmp.1099 = aputv %tmp.1098 %tmp.1096 %tmp.1097;
     %tmp.1101 = const :routeDesc;
     symbol [ routeDesc %tmp.1101 206 13 22 const ];
-    %tmp.1102 = "To CP (FABU)";
+    %tmp.1102 = "From KDOJ";
     %tmp.1103 = dup %tmp.1099;
     %tmp.1104 = aputv %tmp.1103 %tmp.1101 %tmp.1102;
     %tmp.1106 = const :times;
