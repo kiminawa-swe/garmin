@@ -8,6 +8,12 @@ A lightweight, glanceable Garmin Connect IQ widget built in **Monkey C** for the
 ## Features
 <img width="293" height="383" alt="garmin_layout_bus_tracker" src="https://github.com/user-attachments/assets/6101e35e-8aab-4c5d-a6a5-344f43cc6fbc" />
 
+<img width="289" height="386" alt="2nd garmin layout" src="https://github.com/user-attachments/assets/141dc0f2-6909-4659-a052-6b64c1839470" />
+
+<img width="291" height="380" alt="3rd garmin layout" src="https://github.com/user-attachments/assets/7b7b7c8c-2e3c-4f73-8e33-e01f5117d3bc" />
+
+
+
 * **Glance & Full-Screen Widget Views:** Quickly check the next bus departure and countdown directly from your watch's widget glance loop, or open the full view for detailed route descriptions.
 * **Complete UTM Route Coverage:**
   * **Bus C1, C2, C3:** Departures from Kolej 9/10 and Center Point (CP).
